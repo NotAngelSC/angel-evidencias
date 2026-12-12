@@ -8,7 +8,7 @@ Portafolio estático con fotos de las ponencias, historias de los proyectos y un
 - Las constancias están en `assets/constancias/`. Cada imagen tiene una miniatura y una versión de lectura. Las vistas públicas de Ocaña y Montería llevan los números de identificación cubiertos.
 - Las fotos, el certificado del bootcamp Volkswagen y las constancias complementarias están en `assets/images/`. Las dos versiones del CV están en `assets/cv/`.
 - El diseño adaptable está en `assets/styles.css`. El menú, los filtros y el visor están en `assets/app.js`. Los enlaces a las imágenes funcionan también cuando JavaScript está desactivado.
-- Las ilustraciones, el reloj de Celaya y el reto de ajedrez se editan en `assets/motivos.js` y `assets/motivos.css`. La portada y la bitácora respetan la preferencia de movimiento reducido.
+- La viñeta que abre la bitácora está en `assets/images/vineta.svg`. El reloj de Celaya y los demás adornos se editan en `index.html`, `assets/motivos.js` y `assets/motivos.css`. La portada y la bitácora respetan la preferencia de movimiento reducido.
 
 ## Vista local y publicación
 

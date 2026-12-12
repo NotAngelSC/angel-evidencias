@@ -21,10 +21,6 @@
   transform: rotate(-12deg);
   filter: drop-shadow(1px 3px 2px #493a532d);
 }
-.chess-stamp svg path { pointer-events: visiblePainted; }
-.puzzle-invite { display: none; }
-.hero:has(.chess-stamp) .puzzle-invite { display: inline; }
-.chess-stamp:focus-visible { outline: 2px solid var(--violet); outline-offset: 2px; border-radius: 12px; }
 .leaf-trace {
   display: inline-block;
   width: 1.57em;
@@ -35,88 +31,24 @@
   color: #8d739c;
 }
 
-.knight-puzzle {
-  margin-top: 28px;
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background-color: #f2edf7;
-  color: var(--plum);
-}
-.knight-puzzle summary {
+.chapter-ornament {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 16px 22px;
-  border-radius: inherit;
-  font-weight: 650;
-  cursor: pointer;
-  list-style: none;
+  justify-content: center;
+  gap: clamp(7px, 1.8vw, 24px);
+  margin-block: -20px clamp(22px, 3vw, 40px);
+  pointer-events: none;
+  user-select: none;
 }
-.knight-puzzle summary::-webkit-details-marker { display: none; }
-.knight-glyph { font: 1.85rem/1 Georgia, serif; }
-.puzzle-chevron {
-  width: 9px;
-  height: 9px;
-  margin: -4px 3px 0 auto;
-  border-right: 2px solid var(--violet);
-  border-bottom: 2px solid var(--violet);
-  transform: rotate(45deg);
+.chapter-ornament::before, .chapter-ornament::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(to right, transparent, var(--line) 52%);
 }
-.knight-puzzle[open] .puzzle-chevron { margin-top: 4px; transform: rotate(225deg); }
-.puzzle-content {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 298px);
-  gap: clamp(25px, 5vw, 85px);
-  align-items: center;
-  padding: clamp(18px, 3vw, 42px);
-  border-top: 1px solid var(--line);
-}
-.puzzle-copy h3 { max-width: 15em; font: 400 clamp(1.65rem, 3.2vw, 2.72rem)/1.08 var(--serif); letter-spacing: -.045em; }
-.puzzle-copy p { max-width: 450px; margin-top: 12px; color: var(--muted); }
-.puzzle-copy .puzzle-feedback {
-  min-height: 2.9em;
-  margin: 18px 0 10px;
-  color: var(--plum);
-  font-size: .91rem;
-  font-weight: 600;
-}
-.puzzle-reset {
-  padding: 8px 15px; border: 1px solid #a58eb6; border-radius: 24px;
-  background: var(--surface); color: var(--plum); font-size: .86rem; font-weight: 650;
-}
-.puzzle-reset:hover { background: var(--lilac-soft); }
-.knight-board {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  width: 100%;
-  max-width: 298px;
-  border: 3px solid var(--plum);
-  border-radius: 6px;
-  background: var(--plum);
-}
-.puzzle-square {
-  position: relative;
-  display: grid;
-  place-items: center;
-  aspect-ratio: 1;
-  min-width: 0;
-  padding: 0; border: 0; border-radius: 0;
-  background-color: #f5effa; color: var(--plum);
-}
-.puzzle-square.dark { background: #c9b4d9; color: #372740; }
-.puzzle-square.start { box-shadow: inset 0 0 0 2px #7c628e; }
-.puzzle-square.goal { box-shadow: inset 0 0 0 2px var(--plum); }
-.puzzle-square:focus-visible { outline: 3px dashed #392744; outline-offset: -5px; z-index: 3; }
-.square-coordinate {
-  position: absolute; left: 3px; bottom: 2px; z-index: 1;
-  font: 600 .65rem/1 var(--mono); pointer-events: none;
-}
-.goal-marker { color: #6a4684; font: 1.5rem/1 Georgia, serif; pointer-events: none; }
-.occupied .goal-marker { position: absolute; top: 2px; right: 2px; font-size: .8rem; }
-.board-piece { position: relative; z-index: 2; width: 75%; height: auto; pointer-events: none; }
-@media (hover: hover) and (pointer: fine) {
-  .puzzle-square:not([aria-disabled="true"]):hover { box-shadow: inset 0 0 0 2px var(--violet); }
-}
+.chapter-ornament::after { transform: scaleX(-1); }
+.chapter-ornament img { width: clamp(208px, 31vw, 364px); height: auto; flex: none; }
+
 @keyframes album-settle {
   from { opacity: .35; transform: translateY(9px) rotate(0deg); }
   to { opacity: 1; transform: translateY(0) rotate(3deg); }
@@ -138,10 +70,6 @@
     animation: sketch-branch .95s .06s ease-out both;
   }
 }
-@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
-  .chess-stamp svg { transition: transform .24s ease; }
-  .hero-album:hover .chess-stamp svg { transform: translate(1px, -3px) rotate(4deg); }
-}
 @media (min-width: 681px) and (max-width: 1024px) {
   .celaya-clock { right: -15px; }
   .chess-stamp { left: -6px; }
@@ -150,14 +78,11 @@
   .celaya-clock { top: -9px; right: -20px; width: 56px; }
   .chess-stamp { left: -23px; bottom: 19%; width: 52px; }
   .leaf-trace { width: 1.35em; }
-  .puzzle-content { grid-template-columns: 1fr; gap: 16px; }
-  .knight-board { justify-self: center; }
-  .puzzle-copy .puzzle-feedback { min-height: 0; }
-  .knight-puzzle summary { padding-inline: 17px; }
+
 }
 @media (prefers-reduced-motion: reduce) {
   .celaya-clock [data-hand="second"] { visibility: hidden; }
 }
 @media print {
-  .celaya-clock, .chess-stamp, .leaf-trace, .knight-puzzle { display: none; }
+  .celaya-clock, .chess-stamp, .leaf-trace, .chapter-ornament { display: none; }
 }
