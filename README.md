@@ -1,44 +1,15 @@
-# Angel Soto Trejo — Portafolio de trayectoria
+# Ángel Soto Trejo · Mi bitácora
 
-Sitio estático para GitHub Pages. HTML, CSS y JavaScript sin instalación, compilación ni servicios externos. La identidad visual utiliza los colores de NCtrl: verde `#184f47`, marfil `#f3efe4` y terracota `#bb644a`.
+Portafolio estático con fotos de las ponencias, historias de los proyectos y un archivo de reconocimientos. La paleta comparte el lavanda `#efebf7`, el lila `#c9b3e3` y el ciruela `#49355f` del CV. [Abrir la bitácora](https://notangelsc.github.io/angel-evidencias/)
 
-## Publicar en GitHub Pages
+## Editar la bitácora
 
-1. Sube **el contenido de esta carpeta** a la raíz del repositorio de GitHub elegido. `index.html` debe quedar en la raíz.
-2. En **Settings → Pages → Build and deployment**, elige **Deploy from a branch**.
-3. Selecciona la rama `main` y la carpeta **/(root)**. Guarda.
-4. Espera el despliegue de GitHub Pages. Para `NotAngelSC/angel-evidencias`, la dirección prevista es `https://notangelsc.github.io/angel-evidencias/`.
+- El contenido está en `index.html`. Cada ficha de reconocimiento tiene un título, un lugar, una fecha y un apunte en primera persona.
+- Las constancias están en `assets/constancias/`. Cada imagen tiene una miniatura y una versión de lectura. Las vistas públicas de Ocaña y Montería llevan los números de identificación cubiertos.
+- Las fotos, el certificado del bootcamp Volkswagen y las constancias complementarias están en `assets/images/`. Las dos versiones del CV están en `assets/cv/`.
+- El diseño adaptable está en `assets/styles.css`. El menú, los filtros y el visor están en `assets/app.js`. Los enlaces a las imágenes funcionan también cuando JavaScript está desactivado.
+- Las ilustraciones, el reloj de Celaya y el reto de ajedrez se editan en `assets/motivos.js` y `assets/motivos.css`. La portada y la bitácora respetan la preferencia de movimiento reducido.
 
-La dirección anterior es la esperada para esa combinación de cuenta/repositorio, no una confirmación de publicación. No requiere dominio propio ni activa servicios de pago.
+## Vista local y publicación
 
-## Estructura
-
-- `index.html`: textos, proyectos, reconocimientos y enlaces.
-- `assets/styles.css`: diseño adaptable y estilos de impresión.
-- `assets/app.js`: menú móvil, navegación, animaciones al desplazarse y visor de evidencia.
-- `assets/images/`: fotografías y constancias optimizadas en WebP, sin metadatos EXIF.
-- `assets/cv/Angel_Soto_Trejo_CV.pdf`: CV descargable.
-- `assets/cv/Angel_Soto_Trejo_CV.html`: CV en HTML.
-- `.nojekyll`: publicación directa de los archivos.
-
-## Editar
-
-Los textos se editan directamente en `index.html`. NeuroTAP se identifica por `id="neurotap-description"` para facilitar actualizaciones. Añade fotografías como enlaces `a.evidence-link` y un atributo `data-caption` con su descripción. El visor ampliado se activa automáticamente; sin JavaScript el enlace abre la imagen.
-
-Se respetan las preferencias de movimiento reducido. Los textos y enlaces principales son visibles sin JavaScript. Las constancias adicionales usan un elemento nativo `details`; las imágenes se abren en un diálogo con navegación por teclado y cierre con Escape.
-
-## Evidencia y alcance
-
-- Primer lugar en InnovaTecNM: **fase local**, categoría Robots Manipuladores para la Industria.
-- Rally Latinoamericano 2025: primer lugar **regional** en Innovación, equipo Leakova; sede Instituto Tecnológico de Celaya. No se presenta como triunfo nacional ni como ganador general latinoamericano.
-- Las constancias conservadas son imágenes de las vistas previas suministradas; no se presentan como PDF originales ni se enlazan archivos ausentes.
-- NCtrl se describe como prototipo; la recuperación visual es experimental. No se atribuyen métricas de validación industrial.
-- NeuroTAP se describe a partir del artículo proporcionado: captura móvil de voz, sensores inerciales y pantalla táctil para investigación en tamizaje de Parkinson. No se presenta como diagnóstico validado, producto clínico ni modelo predictivo ya implementado.
-- La ponencia de C# y .NET de 2024 fue retirada.
-- El sitio muestra ciudad y estado, sin domicilio particular.
-
-## Vista local
-
-Puedes abrir `index.html` directamente en un navegador. Para servir la carpeta por HTTP, ejecuta `python -m http.server 8765` dentro de esta carpeta y abre `http://127.0.0.1:8765`. Este comando requiere Python instalado.
-
-No se utilizan cookies, analítica, formularios de captura, fuentes remotas ni bibliotecas de terceros.
+Abre `index.html` en un navegador, o sirve la carpeta con `python -m http.server 8765` y visita `http://127.0.0.1:8765`. GitHub Pages publica el contenido de la raíz de la rama `main` del repositorio `NotAngelSC/angel-evidencias`. El archivo `.nojekyll` permite servir los recursos directamente.

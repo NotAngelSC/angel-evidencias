@@ -1,136 +1,192 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#184f47">
-  <meta name="description" content="Angel Soto Trejo: inteligencia artificial, visión artificial y automatización. Proyectos, reconocimientos y participación internacional con evidencia.">
-  <meta property="og:title" content="Angel Soto Trejo — Inteligencia aplicada">
-  <meta property="og:description" content="Proyectos, reconocimientos y experiencias internacionales en inteligencia artificial y automatización.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5fb">
+  <meta name="description" content="Soy Ángel Soto Trejo. Aquí cuento lo que he programado, dónde he presentado NeuroTAP y NCtrl y qué hay detrás de mis reconocimientos.">
+  <meta property="og:title" content="Ángel Soto Trejo · Mi bitácora">
+  <meta property="og:description" content="De la prenómina en Celaya a las ponencias de NeuroTAP. Fotos, proyectos y las constancias de cada encuentro.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://notangelsc.github.io/angel-evidencias/">
   <meta property="og:image" content="https://notangelsc.github.io/angel-evidencias/assets/images/principal.webp">
-  <meta property="og:image:alt" content="Angel Soto Trejo junto a las banderas de México, Panamá y Colombia">
+  <meta property="og:image:alt" content="Ángel junto a las banderas de México, Panamá y Colombia">
   <link rel="canonical" href="https://notangelsc.github.io/angel-evidencias/">
-  <title>Angel Soto Trejo — Inteligencia aplicada</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="assets/images/principal-small.webp">
   <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/motivos.css">
   <script src="assets/app.js" defer></script>
+  <script src="assets/motivos.js" defer></script>
+  <title>Ángel Soto Trejo · Mi bitácora</title>
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
   <div class="reading-progress" aria-hidden="true"></div>
   <header class="site-header">
-    <div class="header-inner wrap">
-      <a class="wordmark" href="#inicio" aria-label="Angel Soto Trejo, inicio">AST<span class="brand-dot">.</span><span class="brand-name">Angel Soto Trejo</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menú <span aria-hidden="true">＋</span></button>
+    <div class="wrap nav-bar">
+      <a class="brand" href="#inicio" aria-label="Ángel Soto Trejo, inicio"><span class="mark" aria-hidden="true">as<span>.</span></span><span>Ángel Soto Trejo</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menú <span aria-hidden="true">☰</span></button>
       <nav id="primary-nav" aria-label="Navegación principal">
-        <a href="#reconocimientos">Reconocimientos</a><a href="#internacional">Internacional</a><a href="#proyectos">Proyectos</a>
-        <a class="nav-contact" href="#contacto">Conversemos <span aria-hidden="true">↗</span></a>
+        <a href="#bitacora">Bitácora</a><a href="#reconocimientos">Reconocimientos</a><a href="#proyectos">Proyectos</a><a class="nav-cv" href="assets/cv/Angel_Soto_Trejo_CV.pdf">Mi CV <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
   <main id="contenido">
     <section class="hero wrap" id="inicio" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="status-mark" aria-hidden="true"></span> Ingeniería · Inteligencia artificial</div>
-        <h1 id="hero-title">Inteligencia<br><em>aplicada.</em><br>Impacto real<span class="terra">.</span></h1>
-        <p class="hero-intro">Soy <strong>Angel Soto Trejo.</strong> Desarrollo soluciones de inteligencia artificial, visión artificial y automatización que conectan datos, procesos y personas.</p>
-        <div class="hero-actions"><a class="button" href="#reconocimientos">Explorar trayectoria <span aria-hidden="true">↓</span></a><a class="text-link" href="assets/cv/Angel_Soto_Trejo_CV.pdf" target="_blank" rel="noopener">Ver CV <span class="file-type">PDF</span><span aria-hidden="true">↗</span></a></div>
-        <div class="hero-bottom"><span>Celaya, Guanajuato · México</span><a href="https://orcid.org/0009-0004-8077-6497" target="_blank" rel="noopener noreferrer">ORCID <span aria-hidden="true">↗</span></a></div>
+        <p class="place"><span class="pin" aria-hidden="true"></span> Celaya, Guanajuato, México</p>
+        <h1 id="hero-title">Hola, soy <br><em>Ángel Soto.</em></h1>
+        <p class="hero-intro">Estudio Ingeniería en Sistemas en el Tec de Celaya. He programado desde la prenómina de una fábrica hasta una app que registra la voz y el movimiento con el celular.</p>
+        <p class="hero-note">También me gustan el ajedrez y Sword Art Online.<span class="puzzle-invite"> Si te animas a jugar, toca el caballo junto a mi foto.</span></p>
+        <div class="hero-actions"><a class="button" href="#bitacora">Leer mi bitácora <span aria-hidden="true">↓</span></a><a class="text-link" href="https://github.com/NotAngelSC">Mi GitHub <span aria-hidden="true">↗</span></a></div>
       </div>
-      <figure class="hero-portrait">
-        <img src="assets/images/principal-small.webp" srcset="assets/images/principal-small.webp 1000w, assets/images/principal.webp 1677w" sizes="(max-width:760px) 92vw, 44vw" width="1677" height="1900" alt="Angel Soto Trejo junto a las banderas de México, Panamá y Colombia" fetchpriority="high">
-        <div class="portrait-corner" aria-hidden="true">01 / TRAYECTORIA</div>
-        <figcaption><span>Ideas que cruzan fronteras.</span><span class="portrait-arrow" aria-hidden="true">↗</span></figcaption>
-      </figure>
+      <figure class="hero-album"><div class="album-backing" aria-hidden="true"></div><div class="print"><span class="tape" aria-hidden="true"></span>
+        <a class="portrait-link evidence-link" href="assets/images/principal.webp" data-caption="México, Panamá y Colombia" data-detail="Soy yo junto a las banderas de los tres países." aria-label="Ampliar mi foto con las banderas">
+          <img src="assets/images/principal-small.webp" srcset="assets/images/principal-small.webp 1000w, assets/images/principal.webp 1677w" sizes="(max-width: 680px) 82vw, (max-width: 1100px) 42vw, 462px" width="1000" height="1133" fetchpriority="high" alt="Ángel Soto junto a las banderas de México, Panamá y Colombia">
+        </a>
+        <figcaption>Con las tres banderas <span> México · Panamá · Colombia</span></figcaption>
+      </div></figure>
     </section>
 
-    <div class="discipline-strip" aria-label="Áreas de trabajo"><div class="wrap"><span>Inteligencia artificial</span><i aria-hidden="true">✳</i><span>Visión artificial</span><i aria-hidden="true">✳</i><span>Automatización</span><i aria-hidden="true">✳</i><span>Análisis de datos</span></div></div>
-
-    <section class="section wrap" id="reconocimientos" aria-labelledby="awards-title">
-      <div class="section-heading reveal"><div><p class="eyebrow"><span>01</span> Reconocimientos destacados</p><h2 id="awards-title">El trabajo habla.<br><em>La evidencia también.</em></h2></div><p class="section-intro">Una selección de proyectos reconocidos por su contribución a la industria, la automatización y la innovación tecnológica.</p></div>
-      <div class="award-grid">
-        <article class="award-card reveal">
-          <a class="evidence-link award-image" href="assets/images/volkswagen.webp" data-caption="Desafío Volkswagen Guanajuato · TraceAIbility" aria-label="Ampliar fotografía del Desafío Volkswagen Guanajuato"><img src="assets/images/volkswagen.webp" width="1440" height="812" alt="Equipo participante en el Desafío Volkswagen Guanajuato" loading="lazy"><span class="image-action" aria-hidden="true">↗</span></a>
-          <div class="award-meta"><span class="award-tag">2.º lugar nacional</span><span>VW-GTO 3.0</span></div>
-          <h3>IA al servicio<br>de la calidad industrial.</h3><p class="project-name">TraceAIbility · Volkswagen Guanajuato</p>
-          <p>Sistema de trazabilidad de fallas en ensamble de motores, con recuperación de información e inteligencia artificial para apoyar el análisis de recurrencias y la toma de decisiones.</p>
-          <a class="text-link small-link evidence-link" href="assets/images/guanajuato-volks-constancia.webp" data-caption="Constancia · Desafío Volkswagen Guanajuato">Consultar constancia <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="award-card reveal">
-          <a class="evidence-link award-image" href="assets/images/merito-laboral.webp" data-caption="Premio Estatal al Mérito Laboral 2024 · Guanajuato" aria-label="Ampliar fotografía del Premio Estatal al Mérito Laboral"><img src="assets/images/merito-laboral.webp" width="1080" height="1026" alt="Entrega del Premio Estatal al Mérito Laboral de Guanajuato" loading="lazy"><span class="image-action" aria-hidden="true">↗</span></a>
-          <div class="award-meta"><span class="award-tag">Premio estatal</span><span>2024</span></div>
-          <h3>Automatizar para<br>hacer mejor el trabajo.</h3><p class="project-name">Mérito Laboral · EmpManagement 2.0</p>
-          <p>Reconocimiento del Gobierno de Guanajuato por la mejora de procesos de prenómina y programación de turnos en Compañía Plástica Internacional.</p>
-          <a class="text-link small-link evidence-link" href="assets/images/empmanagement-2-0-reconocimiento-soto-trejo-angel.webp" data-caption="Reconocimiento · Premio Estatal al Mérito Laboral 2024">Consultar reconocimiento <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="award-card reveal">
-          <a class="evidence-link award-image" href="assets/images/innovatecnm.webp" data-caption="InnovaTecNM 2025 · BG-AM · Robótica industrial" aria-label="Ampliar fotografía de InnovaTecNM"><img src="assets/images/innovatecnm.webp" width="1600" height="1200" alt="Presentación del proyecto de robótica industrial en InnovaTecNM" loading="lazy"><span class="image-action" aria-hidden="true">↗</span></a>
-          <div class="award-meta"><span class="award-tag">1.er lugar · Fase local</span><span>2025</span></div>
-          <h3>Ingeniería que<br>se pone en movimiento.</h3><p class="project-name">InnovaTecNM · Innobótica</p>
-          <p>Primer lugar con el proyecto BG-AM en la categoría Robots Manipuladores para la Industria. Participación posterior en la etapa regional de InnovaTecNM.</p>
-          <a class="text-link small-link evidence-link" href="assets/images/reconocimiento-innovatec-primer-lugar.webp" data-caption="Constancia · Primer lugar local · InnovaTecNM 2025">Consultar constancia <span aria-hidden="true">↗</span></a>
-        </article>
-      </div>
-    </section>
-
-    <section class="international-section" id="internacional" aria-labelledby="international-title">
-      <div class="wrap section">
-        <div class="section-heading reveal"><div><p class="eyebrow"><span>02</span> Proyección internacional</p><h2 id="international-title">Compartir conocimiento.<br><em>Ampliar perspectivas.</em></h2></div><p class="section-intro">Intercambio académico y participación en espacios de innovación de América Latina.</p></div>
-        <div class="international-grid">
-          <article class="international-card reveal">
-            <a class="evidence-link international-photo colombia-photo" href="assets/images/colombia-ponencia.webp" data-caption="Ponencia · XIII Encuentro Internacional de Innovación Tecnológica · Ocaña, Colombia" aria-label="Ampliar fotografía de la ponencia en Colombia"><img src="assets/images/colombia-ponencia.webp" width="1900" height="1266" alt="Ponencia de NeuroTAP en el XIII Encuentro Internacional de Innovación Tecnológica en Ocaña, Colombia" loading="lazy"><span class="image-action" aria-hidden="true">↗</span></a>
-            <div class="international-label"><span>COL / Ocaña</span><span>Ponencia internacional</span></div><h3>XIII Encuentro Internacional<br>de Innovación Tecnológica</h3><p>Presentación de <strong>NeuroTAP</strong> en un espacio de intercambio académico y tecnológico en Colombia.</p>
-            <a class="text-link small-link evidence-link" href="assets/images/colombia-equipo.webp" data-caption="Participación académica · Ocaña, Colombia">Otra perspectiva del encuentro <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="international-card reveal">
-            <a class="evidence-link international-photo panama-photo" href="assets/images/panama-ponencia.webp" data-caption="Ponencia · EISI RedCOLSI 2026 · Ciudad de Panamá, Panamá" aria-label="Ampliar fotografía de la ponencia en Panamá"><img src="assets/images/panama-ponencia.webp" width="1425" height="1900" alt="Participación de Angel Soto Trejo en EISI RedCOLSI 2026, Ciudad de Panamá" loading="lazy"><span class="image-action" aria-hidden="true">↗</span></a>
-            <div class="international-label"><span>PAN / Ciudad de Panamá</span><span>2026</span></div><h3>EISI RedCOLSI 2026</h3><p>Ponente en el <strong>II Encuentro Internacional de Semilleros de Investigación</strong>, en Ciudad de Panamá, Panamá.</p>
-          </article>
+    <section class="wrap section stories" id="bitacora" aria-labelledby="bit-title">
+      <div class="section-heading reveal"><div><p class="kicker">Fotos y apuntes</p><h2 id="bit-title">Mi <em>bitácora.</em></h2></div><a class="text-link" href="#reconocimientos">Ver las constancias <span aria-hidden="true">↓</span></a></div>
+      <span class="anchor-alias" id="internacional"></span>
+      <article class="lead-story reveal">
+        <a class="lead-photo evidence-link" href="assets/images/colombia-ponencia.webp" data-caption="Mi ponencia en el XIII EIIT" data-detail="Ocaña, Colombia · Octubre de 2026. Aquí estoy presentando NeuroTAP." aria-label="Ampliar foto de la ponencia de NeuroTAP"><img src="assets/images/colombia-ponencia.webp" width="1900" height="1266" alt="Ángel con micrófono frente a una diapositiva de NeuroTAP en Ocaña" loading="lazy"><span class="photo-label">XIII EIIT · Ocaña, Colombia</span></a>
+        <div class="lead-copy"><p class="kicker"><span class="dot" aria-hidden="true"></span> Investigación · 2026</p><h3>Así fui contando <em>NeuroTAP.</em></h3>
+          <p>En Ocaña me tocó explicar qué se puede estudiar con algo que casi siempre traemos en la bolsa. NeuroTAP registra la voz, el movimiento y los toques en la pantalla del celular para investigar señales asociadas al Parkinson. La validación clínica sigue pendiente.</p>
+          <p>También presenté el proyecto en Irapuato, Montería y Ciudad de Panamá. En Barranquilla presenté el artículo que escribí con Dewar Rico-Bautista. La UFPSO me reconoció por esa publicación el 27 de noviembre.</p>
+          <div class="links"><a class="text-link evidence-link" href="assets/constancias/noche-ufpso.webp" data-record="noche-ufpso">Ver el reconocimiento UFPSO <span aria-hidden="true">↗</span></a><a class="text-link" href="https://icsc-cities.com/pdf/programa.pdf#page=8">Programa del congreso <span aria-hidden="true">↗</span></a></div>
         </div>
-        <article class="rally-feature reveal">
-          <div><p class="eyebrow light-eyebrow">International Awards</p><h3>Innovación con<br><em>perspectiva latinoamericana.</em></h3><p class="rally-result">1.er lugar regional · Categoría Innovación</p><p>Rally Latinoamericano de Innovación 2025.<br>Equipo <strong>Leakova</strong> · Sede Instituto Tecnológico de Celaya, México.</p><a class="text-link light-link evidence-link" href="assets/images/ganador-rally-latinoamericano-2025-sp.webp" data-caption="Rally Latinoamericano de Innovación 2025 · Reconocimiento del equipo Leakova en la sede Celaya, categoría Innovación">Ver reconocimiento de sede <span aria-hidden="true">↗</span></a></div>
-          <a class="rally-certificate evidence-link" href="assets/images/ganador-rally-latinoamericano-2025-sp.webp" data-caption="Rally Latinoamericano de Innovación 2025 · Reconocimiento del equipo Leakova en la sede Celaya, categoría Innovación" aria-label="Ampliar reconocimiento del Rally Latinoamericano"><img src="assets/images/ganador-rally-latinoamericano-2025-sp.webp" width="900" height="680" alt="Constancia de primer lugar de Innovación del equipo Leakova en la sede Instituto Tecnológico de Celaya" loading="lazy"></a>
-        </article>
+      </article>
+      <div class="story-grid">
+        <article class="story-card reveal"><a class="story-photo photo-panama evidence-link" href="assets/images/panama-ponencia.webp" data-caption="NeuroTAP en EISI RedCOLSI Panamá" data-detail="Ciudad de Panamá · Octubre de 2026." aria-label="Ampliar foto del encuentro en Panamá"><img src="assets/images/panama-ponencia.webp" width="1425" height="1900" alt="Ángel frente al cartel del EISI RedCOLSI Panamá 2026" loading="lazy"></a><div class="story-text"><p class="kicker">Ciudad de Panamá · Oct 2026</p><h3>NeuroTAP en Panamá</h3><p>En el EISI de RedCOLSI hablé de cómo combinar varias señales del celular para estudiar el riesgo de Parkinson. En esa ponencia me centré en lo que se puede medir cuando alguien habla o toca la pantalla.</p><a class="text-link evidence-link" href="assets/constancias/redcolsi-panama.webp" data-record="redcolsi-panama">Ver la constancia <span aria-hidden="true">↗</span></a></div></article>
+        <article class="story-card reveal"><a class="story-photo paper-photo evidence-link" href="assets/constancias/caribe-investiga.webp" data-record="caribe-investiga" aria-label="Ampliar la constancia de Caribe Investiga"><img src="assets/constancias/caribe-investiga-mini.webp" width="568" height="439" alt="Constancia de la presentación de NCtrl en Caribe Investiga 2026" loading="lazy"></a><div class="story-text"><p class="kicker">Santa Marta · Nov 2026</p><h3>En el Caribe hablé de NCtrl</h3><p>Cuando se repite una falla en una planta, ¿cómo encuentras el reporte de la vez pasada? En Caribe Investiga conté cómo estoy probando esa idea con búsqueda en texto e imágenes.</p><a class="text-link evidence-link" href="assets/constancias/caribe-investiga.webp" data-record="caribe-investiga">Ver la constancia <span aria-hidden="true">↗</span></a></div></article>
+        <article class="story-card reveal"><a class="story-photo photo-laboral evidence-link" href="assets/images/merito-laboral.webp" data-caption="Premio Estatal al Mérito Laboral" data-detail="Guanajuato, 2024. La entrega del reconocimiento por EmpManagement 2.0." aria-label="Ampliar foto de la entrega del Mérito Laboral"><img src="assets/images/merito-laboral.webp" width="1080" height="1026" alt="Entrega del Premio Estatal al Mérito Laboral de Guanajuato" loading="lazy"></a><div class="story-text"><p class="kicker">Guanajuato · 2024</p><h3>De la prenómina al premio</h3><p>Con EmpManagement 2.0 reuní las asistencias y la prenómina en un solo sistema. Así reduje en más de un 70 % el tiempo que nos tomaba prepararla. Por ese proyecto recibí el Mérito Laboral.</p><a class="text-link evidence-link" href="assets/constancias/merito-laboral.webp" data-record="merito-laboral">Ver el premio estatal <span aria-hidden="true">↗</span></a></div></article>
       </div>
     </section>
 
-    <section class="section wrap" id="proyectos" aria-labelledby="projects-title">
-      <div class="section-heading reveal"><div><p class="eyebrow"><span>03</span> Proyectos seleccionados</p><h2 id="projects-title">De la idea<br><em>a una solución útil.</em></h2></div><p class="section-intro">Software, inteligencia artificial y automatización aplicados a problemas concretos.</p></div>
+    <section class="shelf" id="reconocimientos" aria-labelledby="proof-title"><div class="wrap section">
+      <div class="section-heading reveal"><div><p class="kicker">2024–2026</p><h2 id="proof-title">Mis <em>reconocimientos.</em></h2></div><p class="section-aside">Abre una constancia para leerla de cerca y ver qué presenté en ese encuentro.</p></div>
+      <div class="filter-tools" hidden><div class="filters" role="group" aria-label="Filtrar reconocimientos">
+        <button type="button" data-filter="todos" aria-pressed="true">Todos</button><button type="button" data-filter="investigacion" aria-pressed="false">Investigación</button><button type="button" data-filter="industria" aria-pressed="false">Industria</button><button type="button" data-filter="retos" aria-pressed="false">Retos y robótica</button>
+      </div><p id="record-count" role="status" aria-live="polite"></p></div>
+      <div class="records">
+        <article class="record" data-category="investigacion" id="ficha-noche-ufpso">
+          <a class="record-link evidence-link" href="assets/constancias/noche-ufpso.webp" data-record="noche-ufpso" aria-label="Ver constancia de La noche de reconocimientos de la UFPSO">
+            <span class="document-mat investigacion"><img src="assets/constancias/noche-ufpso-mini.webp" width="309" height="509" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">Reconocimiento</span><h3>La noche de reconocimientos de la UFPSO</h3><p>Ocaña, Colombia <span>·</span> 27 nov 2026</p></div>
+          </a>
+          <p class="record-note">La Universidad Francisco de Paula Santander me reconoció por la publicación de NeuroTAP en ICSC-CITIES. Recibí la distinción en la Noche de Reconocimientos de la Investigación y Extensión.</p>
+        </article>
+        <article class="record" data-category="industria" id="ficha-caribe-investiga">
+          <a class="record-link evidence-link" href="assets/constancias/caribe-investiga.webp" data-record="caribe-investiga" aria-label="Ver constancia de NCtrl en Caribe Investiga">
+            <span class="document-mat industria"><img src="assets/constancias/caribe-investiga-mini.webp" width="568" height="439" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">Ponencia</span><h3>NCtrl en Caribe Investiga</h3><p>Santa Marta, Colombia <span>·</span> 12–13 nov 2026</p></div>
+          </a>
+          <p class="record-note">En Caribe Investiga presenté NCtrl. La pregunta que llevé fue cómo aprovechar el historial de una planta cuando vuelve a aparecer una falla. Mostré cómo estoy explorando esa búsqueda con RAG y visión por computadora.</p>
+        </article>
+        <article class="record" data-category="investigacion" id="ficha-smart-cities">
+          <a class="record-link evidence-link" href="assets/constancias/smart-cities.webp" data-record="smart-cities" aria-label="Ver constancia de El artículo de NeuroTAP en Smart Cities">
+            <span class="document-mat investigacion"><img src="assets/constancias/smart-cities-mini.webp" width="568" height="320" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">Artículo y ponencia</span><h3>El artículo de NeuroTAP en Smart Cities</h3><p>Barranquilla, Colombia <span>·</span> 11 nov 2026</p></div>
+          </a>
+          <p class="record-note">Escribí con Dewar Rico-Bautista «NeuroTAP: A Smart Public Health Screening Infrastructure Based on Edge AI and Ubiquitous Mobile Sensing». Presenté el artículo en el IX Ibero-American Congress of Smart Cities (ICSC-CITIES 2026).</p>
+        </article>
+        <article class="record" data-category="investigacion" id="ficha-redcolsi-panama">
+          <a class="record-link evidence-link" href="assets/constancias/redcolsi-panama.webp" data-record="redcolsi-panama" aria-label="Ver constancia de NeuroTAP en el EISI de Panamá">
+            <span class="document-mat investigacion"><img src="assets/constancias/redcolsi-panama-mini.webp" width="568" height="439" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">Ponencia</span><h3>NeuroTAP en el EISI de Panamá</h3><p>Ciudad de Panamá, Panamá <span>·</span> Oct 2026</p></div>
+          </a>
+          <p class="record-note">Llevé NeuroTAP al II Encuentro Internacional de Semilleros de Investigación de RedCOLSI. Hablé de cómo el celular registra señales de voz y movimiento para estudiar el riesgo de Parkinson.</p>
+        </article>
+        <article class="record" data-category="investigacion" id="ficha-enisi-monteria">
+          <a class="record-link evidence-link" href="assets/constancias/enisi-monteria.webp" data-record="enisi-monteria" aria-label="Ver constancia de NeuroTAP en el ENISI">
+            <span class="document-mat investigacion"><img src="assets/constancias/enisi-monteria-mini.webp" width="568" height="439" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">Ponencia</span><h3>NeuroTAP en el ENISI</h3><p>Montería, Colombia <span>·</span> Oct 2026</p></div>
+          </a>
+          <p class="record-note">En el ENISI 2026 de RedCOLSI presenté la parte de NeuroTAP que estudia biomarcadores acústicos y de movimiento. Fue el XXIX Encuentro Nacional y XXIII Encuentro Internacional de Semilleros de Investigación.</p>
+        </article>
+        <article class="record" data-category="investigacion" id="ficha-eiit-ocana">
+          <a class="record-link evidence-link" href="assets/constancias/eiit-ocana.webp" data-record="eiit-ocana" aria-label="Ver constancia de Mi ponencia en el XIII EIIT">
+            <span class="document-mat investigacion"><img src="assets/constancias/eiit-ocana-mini.webp" width="568" height="401" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">Ponencia oral</span><h3>Mi ponencia en el XIII EIIT</h3><p>Ocaña, Colombia <span>·</span> 14–16 oct 2026</p></div>
+          </a>
+          <p class="record-note">En el XIII Encuentro Internacional de Innovación Tecnológica conté cómo NeuroTAP recoge señales de voz y movimiento. La foto de la ponencia que abre la bitácora es de este encuentro.</p>
+        </article>
+        <article class="record" data-category="investigacion" id="ficha-innova-neurotap">
+          <a class="record-link evidence-link" href="assets/constancias/innova-neurotap.webp" data-record="innova-neurotap" aria-label="Ver constancia de NeuroTAP en InnovaTecNM">
+            <span class="document-mat investigacion"><img src="assets/constancias/innova-neurotap-mini.webp" width="393" height="509" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">Participación regional</span><h3>NeuroTAP en InnovaTecNM</h3><p>Irapuato, México <span>·</span> 28 sep–1 oct 2026</p></div>
+          </a>
+          <p class="record-note">Presenté NeuroTAP en Tecnologías para la Salud Humana, en la etapa regional de InnovaTecNM 2026, Región 4. Llevé el prototipo al certamen de proyectos de licenciatura.</p>
+        </article>
+        <article class="record" data-category="retos" id="ficha-rally-leakova">
+          <a class="record-link evidence-link" href="assets/constancias/rally-leakova.webp" data-record="rally-leakova" aria-label="Ver constancia de El Rally con el equipo Leakova">
+            <span class="document-mat retos"><img src="assets/constancias/rally-leakova-mini.webp" width="568" height="401" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">1.er lugar regional</span><h3>El Rally con el equipo Leakova</h3><p>Celaya, México <span>·</span> 10–11 oct 2025</p></div>
+          </a>
+          <p class="record-note">Con el equipo Leakova obtuvimos el primer lugar regional en Innovación del Rally Latinoamericano de Innovación 2025. Participamos desde la sede del Instituto Tecnológico de Celaya.</p>
+        </article>
+        <article class="record" data-category="retos" id="ficha-innova-bg-am">
+          <a class="record-link evidence-link" href="assets/constancias/innova-bg-am.webp" data-record="innova-bg-am" aria-label="Ver constancia de BG-AM y el primer lugar en Innobótica">
+            <span class="document-mat retos"><img src="assets/constancias/innova-bg-am-mini.webp" width="393" height="509" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">1.er lugar local</span><h3>BG-AM y el primer lugar en Innobótica</h3><p>Celaya, México <span>·</span> Jun 2025</p></div>
+          </a>
+          <p class="record-note">Con BG-AM, nuestro robot manipulador industrial, ganamos el primer lugar de Innobótica en la etapa local de InnovaTecNM 2025. Más adelante también llevamos el robot a la regional.</p>
+        </article>
+        <article class="record" data-category="retos" id="ficha-hack-canacintra">
+          <a class="record-link evidence-link" href="assets/constancias/hack-canacintra.webp" data-record="hack-canacintra" aria-label="Ver constancia de ALISPHERE en CANACINTRA">
+            <span class="document-mat retos"><img src="assets/constancias/hack-canacintra-mini.webp" width="568" height="426" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">Hackathon</span><h3>ALISPHERE en CANACINTRA</h3><p>Ciudad de México, México <span>·</span> 19–21 sep 2024</p></div>
+          </a>
+          <p class="record-note">Participé con ALISPHERE en el Hackathon CANACINTRA México 2024. Fueron tres días de trabajo en la sede de CANACINTRA en Ciudad de México.</p>
+        </article>
+        <article class="record" data-category="industria" id="ficha-merito-laboral">
+          <a class="record-link evidence-link" href="assets/constancias/merito-laboral.webp" data-record="merito-laboral" aria-label="Ver constancia de Mérito Laboral por EmpManagement 2.0">
+            <span class="document-mat industria"><img src="assets/constancias/merito-laboral-mini.webp" width="568" height="439" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">Premio estatal</span><h3>Mérito Laboral por EmpManagement 2.0</h3><p>Guanajuato, México <span>·</span> 2024</p></div>
+          </a>
+          <p class="record-note">Con EmpManagement 2.0 reduje en más de 70 % el tiempo de preparación de la nómina en Compañía Plástica Internacional. Por ese proyecto recibí el Premio Estatal al Mérito Laboral de Guanajuato.</p>
+        </article>
+        <article class="record" data-category="industria" id="ficha-volkswagen">
+          <a class="record-link evidence-link" href="assets/images/guanajuato-volks-constancia.webp" data-record="volkswagen" aria-label="Ver constancia de TraceAIbility en el Desafío Volkswagen">
+            <span class="document-mat industria"><img src="assets/images/guanajuato-volks-constancia.webp" width="900" height="680" loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true">↗</span></span>
+            <div class="record-info"><span class="record-type">2.º lugar nacional</span><h3>TraceAIbility en el Desafío Volkswagen</h3><p>Guanajuato, México <span>·</span> VW-GTO 3.0</p></div>
+          </a>
+          <p class="record-note">En el Desafío Volkswagen Guanajuato trabajé en TraceAIbility para seguir el rastro de piezas con fallas en el ensamble de motores. El equipo obtuvo el segundo lugar nacional. Guardé la constancia del bootcamp, que fue una de las etapas del desafío.</p>
+        </article>
+      </div>
+      <details class="extra-archive" id="archivo"><summary><span>Otras constancias de talleres y encuentros</span><span class="toggle-symbol" aria-hidden="true"></span></summary><div class="archive-grid">
+          <a class="archive-item evidence-link" href="assets/images/angel-soto-trejo-innovatec-regional.webp" data-caption="InnovaTecNM regional" data-detail="Con BG-AM en Aguascalientes, Región 3 · Sep 2025"><img src="assets/images/angel-soto-trejo-innovatec-regional.webp" width="900" height="680" alt="" loading="lazy"><span><strong>InnovaTecNM regional</strong><small>Con BG-AM en Aguascalientes, Región 3 · Sep 2025</small></span><span aria-hidden="true">↗</span></a>
+          <a class="archive-item evidence-link" href="assets/images/constancia-innobotica.webp" data-caption="Innobótica" data-detail="Mi constancia de participación en robótica"><img src="assets/images/constancia-innobotica.webp" width="900" height="680" alt="" loading="lazy"><span><strong>Innobótica</strong><small>Mi constancia de participación en robótica</small></span><span aria-hidden="true">↗</span></a>
+          <a class="archive-item evidence-link" href="assets/images/reconocimiento-cisti2025.webp" data-caption="Taller de agentes de IA" data-detail="Di el taller de automatización de procesos en CISTI · Nov 2025"><img src="assets/images/reconocimiento-cisti2025.webp" width="900" height="680" alt="" loading="lazy"><span><strong>Taller de agentes de IA</strong><small>Di el taller de automatización de procesos en CISTI · Nov 2025</small></span><span aria-hidden="true">↗</span></a>
+          <a class="archive-item evidence-link" href="assets/images/reconocimiento-curso-ia.webp" data-caption="Aplicación de Inteligencia Artificial" data-detail="Un curso que tomé en septiembre de 2025"><img src="assets/images/reconocimiento-curso-ia.webp" width="900" height="680" alt="" loading="lazy"><span><strong>Aplicación de Inteligencia Artificial</strong><small>Un curso que tomé en septiembre de 2025</small></span><span aria-hidden="true">↗</span></a>
+          <a class="archive-item evidence-link" href="assets/images/feria-proyectos-linces-2025.webp" data-caption="Feria de Proyectos Linces" data-detail="Presenté BG-AM en la feria · Nov 2025"><img src="assets/images/feria-proyectos-linces-2025.webp" width="900" height="680" alt="" loading="lazy"><span><strong>Feria de Proyectos Linces</strong><small>Presenté BG-AM en la feria · Nov 2025</small></span><span aria-hidden="true">↗</span></a>
+      </div></details>
+    </div></section>
+
+    <section class="section wrap projects" id="proyectos" aria-labelledby="projects-title">
+      <div class="section-heading reveal"><div><p class="kicker">Código y prototipos</p><h2 id="projects-title">Lo que he <em>programado.</em></h2></div><a class="text-link" href="https://github.com/NotAngelSC">Ver mi GitHub <span aria-hidden="true">↗</span></a></div>
       <div class="project-list">
-        <article class="project-row featured-project reveal">
-          <div class="project-index">01 / CALIDAD INDUSTRIAL</div><div class="project-content"><h3>NCtrl<span class="terra">.</span></h3><p>Plataforma de gestión de no conformidades industriales: trazabilidad, acciones correctivas, análisis de recurrencias y reportes. Integra recuperación de conocimiento, RAG local opcional y recuperación visual experimental.</p><ul class="tech-list" aria-label="Tecnologías de NCtrl"><li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>RAG</li></ul><a class="text-link" href="https://github.com/NotAngelSC/NCtrl-showcase" target="_blank" rel="noopener noreferrer">Explorar proyecto <span aria-hidden="true">↗</span></a></div><span class="project-status">Prototipo de software</span>
-        </article>
-        <article class="project-row reveal"><div class="project-index">02 / INVESTIGACIÓN</div><div class="project-content"><h3>NeuroTAP</h3><p id="neurotap-description">Prototipo de investigación móvil para el tamizaje multimodal de Parkinson. Integra captura de voz, sensores inerciales y pantalla táctil, controles de calidad y extracción de características con una arquitectura que prioriza el procesamiento local.</p><ul class="tech-list" aria-label="Áreas de NeuroTAP"><li>Señales de voz</li><li>Sensores móviles</li><li>Extracción de características</li></ul><p class="project-note">Prototipo de investigación · Validación clínica pendiente.</p><a class="text-link evidence-link" href="assets/images/colombia-ponencia.webp" data-caption="NeuroTAP · Ponencia en el XIII EIIT, Ocaña, Colombia">Ver presentación <span aria-hidden="true">↗</span></a></div><span class="project-status">Presentación internacional</span></article>
-        <article class="project-row reveal"><div class="project-index">03 / IA APLICADA</div><div class="project-content"><h3>TraceAIbility</h3><p>Sistema de apoyo al aseguramiento de calidad en ensamble de motores. Digitaliza la trazabilidad de piezas no conformes y emplea RAG con embeddings locales para consultar información y analizar fallas recurrentes.</p><ul class="tech-list" aria-label="Tecnologías de TraceAIbility"><li>Python</li><li>React Native</li><li>RAG</li><li>Embeddings</li></ul></div><span class="project-status">Desafío Volkswagen</span></article>
-        <article class="project-row reveal"><div class="project-index">04 / AUTOMATIZACIÓN</div><div class="project-content"><h3>EmpManagement</h3><p>Sistema de prenómina y recursos humanos con control biométrico, contratos, inventario e indicadores. Automatización que redujo más de 70% el tiempo de preparación de la nómina.</p><ul class="tech-list" aria-label="Tecnologías de EmpManagement"><li>C#</li><li>.NET</li><li>SQL Server</li></ul></div><span class="project-status">Mérito Laboral 2024</span></article>
+        <article class="project reveal"><div><p class="kicker">Calidad industrial</p><h3>NCtrl</h3></div><div><p>Estoy armando un prototipo para seguir una no conformidad desde que se reporta hasta la acción correctiva. Además del historial y los reportes, estoy probando búsqueda local con RAG y similitud entre imágenes.</p><p class="tools">React · FastAPI · PostgreSQL / pgvector · Docker</p></div><a class="text-link" href="https://github.com/NotAngelSC/NCtrl-showcase">Ver el proyecto <span aria-hidden="true">↗</span></a></article>
+        <article class="project reveal"><div><p class="kicker">Investigación móvil</p><h3>NeuroTAP</h3></div><div><p id="neurotap-description">En el celular recojo datos de voz, movimiento y tacto. El prototipo revisa la calidad de las señales y extrae características para investigar el tamizaje de Parkinson.</p><p class="tools">Sensores móviles · Procesamiento local · Biomarcadores digitales</p></div><a class="text-link evidence-link" href="assets/constancias/smart-cities.webp" data-record="smart-cities">Ver la constancia del artículo <span aria-hidden="true">↗</span></a></article>
+        <article class="project reveal"><div><p class="kicker">Ensamble de motores</p><h3>TraceAIbility</h3></div><div><p>Desarrollé una herramienta para rastrear piezas con fallas y consultar reportes anteriores. Con el equipo conseguimos el segundo lugar nacional en el Desafío VW-GTO 3.0.</p><p class="tools">Python · React Native · RAG con embeddings locales</p></div><a class="text-link evidence-link" href="assets/images/volkswagen.webp" data-caption="Nuestro equipo en el Desafío Volkswagen" data-detail="TraceAIbility · Volkswagen Guanajuato.">Ver la foto del equipo <span aria-hidden="true">↗</span></a></article>
+        <article class="project reveal"><div><p class="kicker">Automatización</p><h3>EmpManagement</h3></div><div><p>Conecté las asistencias biométricas con los turnos, la prenómina y los reportes de personal de Compañía Plástica Internacional.</p><p class="tools">C# · .NET · SQL Server</p></div><a class="text-link evidence-link" href="assets/constancias/merito-laboral.webp" data-record="merito-laboral">Ver el reconocimiento <span aria-hidden="true">↗</span></a></article>
       </div>
-      <div class="capabilities reveal"><p class="eyebrow">Herramientas que conectan la solución</p><p>Python <span>·</span> Visión artificial <span>·</span> Power BI <span>·</span> Big data <span>·</span> Análisis de datos <span>·</span> Automatización</p></div>
+      <div class="album-strip reveal">
+        <figure><a class="evidence-link" href="assets/images/innovatecnm.webp" data-caption="El robot BG-AM" data-detail="Así presentamos el manipulador industrial en InnovaTecNM." aria-label="Ampliar la foto de BG-AM"><img src="assets/images/innovatecnm.webp" width="1600" height="1200" alt="Robot BG-AM junto a las pantallas de la demostración" loading="lazy"></a><figcaption>BG-AM, listo para la demo.</figcaption></figure>
+        <figure><a class="evidence-link" href="assets/images/colombia-equipo.webp" data-caption="El escenario del XIII EIIT" data-detail="Así se veía el auditorio en Ocaña, Colombia." aria-label="Ampliar la foto del auditorio de Ocaña"><img src="assets/images/colombia-equipo.webp" width="1900" height="1425" alt="Vista del auditorio con la presentación de NeuroTAP en la pantalla" loading="lazy"></a><figcaption>El auditorio en Ocaña.</figcaption></figure>
+        <figure><a class="evidence-link" href="assets/images/volkswagen.webp" data-caption="El equipo del Desafío Volkswagen" data-detail="Mi equipo de TraceAIbility al terminar el desafío." aria-label="Ampliar la foto del equipo Volkswagen"><img src="assets/images/volkswagen.webp" width="1440" height="812" alt="Equipo de TraceAIbility sosteniendo constancias del Desafío Volkswagen" loading="lazy"></a><figcaption>Con el equipo de Volkswagen.</figcaption></figure>
+      </div>
     </section>
-
-    <section class="archive-section" id="archivo" aria-labelledby="archive-title"><div class="wrap section">
-      <div class="section-heading reveal"><div><p class="eyebrow"><span>04</span> Archivo de trayectoria</p><h2 id="archive-title">Otros espacios.<br><em>El mismo compromiso.</em></h2></div><p class="section-intro">Constancias de participación, formación y divulgación que complementan los reconocimientos principales.</p></div>
-      <details class="evidence-archive reveal"><summary><span>Explorar constancias adicionales <small>Formación · Participación · Divulgación</small></span><span class="details-icon" aria-hidden="true">＋</span></summary>
-        <div class="archive-grid">
-          <a class="archive-item evidence-link" href="assets/images/reconocimientohcm24-angelsoto.webp" data-caption="Hackathon CANACINTRA México 2024 · Participación con ALISPHERE"><img src="assets/images/reconocimientohcm24-angelsoto.webp" width="900" height="680" alt="Reconocimiento de participación en Hackathon CANACINTRA México 2024" loading="lazy"><span>Hackathon CANACINTRA<small>2024 · Participación / ALISPHERE</small></span><b aria-hidden="true">↗</b></a>
-          <a class="archive-item evidence-link" href="assets/images/angel-soto-trejo-innovatec-regional.webp" data-caption="InnovaTecNM 2025 · BG-AM · Región 3 · Aguascalientes · 23–26 de septiembre de 2025"><img src="assets/images/angel-soto-trejo-innovatec-regional.webp" width="900" height="680" alt="Constancia de participación regional en InnovaTecNM 2025" loading="lazy"><span>InnovaTecNM regional<small>2025 · BG-AM / Región 3</small></span><b aria-hidden="true">↗</b></a>
-          <a class="archive-item evidence-link" href="assets/images/constancia-innobotica.webp" data-caption="Innobótica · Constancia de participación"><img src="assets/images/constancia-innobotica.webp" width="900" height="680" alt="Constancia de Innobótica" loading="lazy"><span>Innobótica<small>Robótica e innovación</small></span><b aria-hidden="true">↗</b></a>
-          <a class="archive-item evidence-link" href="assets/images/reconocimiento-cisti2025.webp" data-caption="CISTI · Noviembre de 2025 · Instructor del taller Agentes de IA para la automatización de procesos (Nivel Básico)"><img src="assets/images/reconocimiento-cisti2025.webp" width="900" height="680" alt="Reconocimiento como instructor del taller de agentes de IA en CISTI 2025" loading="lazy"><span>Agentes de IA y automatización<small>CISTI 2025 · Instructor</small></span><b aria-hidden="true">↗</b></a>
-          <a class="archive-item evidence-link" href="assets/images/reconocimiento-curso-ia.webp" data-caption="Curso de Aplicación de Inteligencia Artificial · Septiembre de 2025 · Reconocimiento de participación"><img src="assets/images/reconocimiento-curso-ia.webp" width="900" height="680" alt="Reconocimiento de participación en el curso de Aplicación de Inteligencia Artificial" loading="lazy"><span>Aplicación de Inteligencia Artificial<small>2025 · Formación y actualización</small></span><b aria-hidden="true">↗</b></a>
-          <a class="archive-item evidence-link" href="assets/images/feria-proyectos-linces-2025.webp" data-caption="Feria de Proyectos Linces · BG-AM · 21 de noviembre de 2025"><img src="assets/images/feria-proyectos-linces-2025.webp" width="900" height="680" alt="Constancia de presentación de BG-AM en Feria de Proyectos Linces 2025" loading="lazy"><span>Feria de Proyectos Linces<small>2025 · Presentación de BG-AM</small></span><b aria-hidden="true">↗</b></a>
-        </div>
-        <p class="archive-note">Las constancias se muestran como imágenes de la documentación disponible.</p>
-      </details>
-    </div></section>
-
-    <section class="contact-section" id="contacto" aria-labelledby="contact-title"><div class="wrap">
-      <div class="contact-top reveal"><p class="eyebrow light-eyebrow">La siguiente idea empieza con una conversación.</p><h2 id="contact-title">Construyamos<br><em>algo que importe.</em><span class="contact-asterisk" aria-hidden="true">✳</span></h2><a class="contact-email" href="mailto:angelscg20@gmail.com">angelscg20@gmail.com <span aria-hidden="true">↗</span></a></div>
-      <div class="contact-bottom"><div><p class="footer-name">Angel Soto Trejo<span class="terra">.</span></p><p>IA · Visión artificial · Automatización</p><p class="footer-location">Celaya, Guanajuato · México</p></div><div class="contact-links"><a href="assets/cv/Angel_Soto_Trejo_CV.pdf" target="_blank" rel="noopener">CV en PDF <span aria-hidden="true">↗</span></a><a href="assets/cv/Angel_Soto_Trejo_CV.html" target="_blank" rel="noopener">CV en HTML <span aria-hidden="true">↗</span></a><a href="https://github.com/NotAngelSC" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://orcid.org/0009-0004-8077-6497" target="_blank" rel="noopener noreferrer">ORCID · 0009-0004-8077-6497 <span aria-hidden="true">↗</span></a></div></div>
-      <footer class="site-footer"><span>© 2026 Angel Soto Trejo</span><span>Ingeniería con propósito.</span><a href="#inicio">Volver al inicio <span aria-hidden="true">↑</span></a></footer>
-    </div></section>
   </main>
-  <dialog class="lightbox" aria-labelledby="lightbox-title"><button class="lightbox-close" type="button" aria-label="Cerrar imagen">Cerrar <span aria-hidden="true">×</span></button><div class="lightbox-stage"><img id="lightbox-image" alt=""></div><div class="lightbox-caption"><p id="lightbox-title"></p><a id="lightbox-original" href="#" target="_blank" rel="noopener">Abrir imagen <span aria-hidden="true">↗</span></a></div></dialog>
+  <footer id="contacto"><div class="wrap footer-inner"><div><p class="kicker">Contacto</p><h2>¿Platicamos?</h2><a class="email" href="mailto:angelscg20@gmail.com">angelscg20@gmail.com <span aria-hidden="true">↗</span></a></div><div class="footer-links"><a href="https://github.com/NotAngelSC">GitHub ↗</a><a href="https://orcid.org/0009-0004-8077-6497">ORCID ↗</a><a href="assets/cv/Angel_Soto_Trejo_CV.pdf">CV en PDF ↗</a><a href="assets/cv/Angel_Soto_Trejo_CV.html">CV en HTML ↗</a></div></div><div class="wrap footer-bottom"><span>Ángel Soto Trejo · Celaya, México</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar"><p id="viewer-meta"></p><button type="button" class="viewer-close" aria-label="Cerrar visor">Cerrar <span aria-hidden="true">×</span></button></div>
+    <div class="viewer-stage"><img id="viewer-image" alt=""></div>
+    <div class="viewer-info"><div><h2 id="viewer-title"></h2><p id="viewer-detail"></p></div><a class="text-link" id="viewer-full" target="_blank" rel="noopener">Abrir imagen completa <span aria-hidden="true">↗</span></a></div>
+    <div class="viewer-nav" hidden><button type="button" id="viewer-prev">← Anterior</button><span id="viewer-position" aria-live="polite"></span><button type="button" id="viewer-next">Siguiente →</button></div>
+  </dialog>
 </body>
 </html>
