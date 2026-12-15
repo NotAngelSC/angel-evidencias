@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 145" fill="none">
+  <defs>
+    <linearGradient id="cliff" x1="0" y1="0" x2=".45" y2="1">
+      <stop stop-color="#c2aecb"/><stop offset="1" stop-color="#8b759b"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b8cdd4"/><stop offset=".72" stop-color="#c8dae1"/><stop offset="1" stop-color="#dce7eb" stop-opacity="0"/>
+    </linearGradient>
+    <g id="fir" stroke="#887293" stroke-linejoin="round" stroke-width="1.1">
+      <path d="M0 0v-30" stroke-linecap="round"/>
+      <path d="m0-32-4 10 2-1-5 9 4-1-6 9 9-2 8 2-5-9 3 1-5-9 2 1z" fill="#b4a2be"/>
+      <path d="m0-27 1 7m-2 3-3 3m5 3 3 2" stroke="#eee6f1" stroke-width=".8"/>
+    </g>
+  </defs>
+
+  <!-- Distant ridges and a high shelf, glimpsed through the mist. -->
+  <g stroke="#c6b5cf" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 62h26l14-5 13 2 22-10 11 4m-76 14h12m7 0h12M113 48l15-7 10 2 22-13 12 5 18-13 24 11 9-2 16 9m-78-10 1 6m28-14 10 10 5 1" stroke-width=".9"/>
+    <path d="m297 28 17-2 23-10 12 4 9-2 11 5 24 3-18 2-7 5-6-3-11 6-5-4-15 2-9-5z" fill="#e8deec" stroke-width=".85"/>
+    <path d="m322 28 15-2 16 1 21-2m-18 13h12m5 0h4M7 84h14m-8 5h18m326-31 8-2 11 2h30m-14 5h19" stroke-width="1"/>
+  </g>
+
+  <!-- Sheared stone beneath the two banks. -->
+  <g stroke="#806c8d" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m26 80 26-7 53-5 45 4 28 3-8 9-11 2-5 9-14 4-9 15-8-5-10 15-7-14-8-2-5-12-14 4-12-9-12-1-9-6z" fill="url(#cliff)"/>
+    <path d="m80 87 14 1 6 10 11 8 2 18-7-14-8-2-5-12-14 4zm48 6 14-8 16-3-9 8-12 10-6 14-8-5z" fill="#9a84a7" stroke="none"/>
+    <path d="m56 83 12 4 6 8m27-10 7 7 1 7m4-16 6 11-2 9m29-15-7 6m-10 12-3 4" stroke-width=".85"/>
+    <path d="m224 75 31-9 54-3 38 5 41 7-16 4-9 7-14-1-9 7-11 2-10 12-11-2-13 15-9-10-13 2-12-17-12-2-7-9-13-2z" fill="url(#cliff)"/>
+    <path d="m265 86 14 2 7 11 9 6v14l-9-10-13 2-12-17zm42-2 20-6 18 1-13 7-13 20-11-2 7-10z" fill="#9f8aad" stroke="none"/>
+    <path d="m240 81 13 4 7 5m16 2 8 12m36-17-6 9m28-16-9 7m-39 23 1 4" stroke-width=".85"/>
+    <path d="m126 122 4-3-1 6-2 2zm176 4 6-4 3 2-6 6zm-41-17 4 1-1 5z" fill="#b9a6c3" stroke-width=".8"/>
+
+    <!-- Meadow edges and the old aqueduct-like footbridge. -->
+    <path d="m26 80 11-4 19-2 12-5 17-1 11-5 19 2 13 5 25-1 25 6-17 4-21 1-21 5-21-2-18 1-18-3-14 2z" fill="#e7deeb"/>
+    <path d="m224 75 11-7 22-2 15-6 16 1 13-3 19 4 17-1 16 6 13 1 22 7-23 2-13-1-14 4-17-1-21 5-21-2-18 2-14-4z" fill="#dfd3e6"/>
+    <path d="m143 73 22-3 17-6 22-4 20 2 22 7 15 1v8l-14-2q-8-17-17-5l-2 9-6-1q-2-17-14-17-13 1-13 18l-6 1q-1-15-11-12-7 2-8 14l-5 1q-2-11-10-7l-4 4-8-1z" fill="#cbb9d4" stroke-width="1.25"/>
+    <path d="m143 72 21-3 18-6 22-4 20 2 23 7 14 1v3l-15-1-22-7-20-2-21 4-18 6-22 3z" fill="#eae0ef" stroke-width=".95"/>
+    <path d="m167 75 4 2m8-7 1 3m8-6-2 3m9-7 2 4m11-5v4m7-3-1 3m6 0-2 3m4 2-2 2m10-6 2 3m7-1-1 2m-87 5 2 2" stroke-width=".8"/>
+    <path d="m45 79 16-2m12 1 10-2m16 3 9-2m15-4 7 1m138-2 12-3m14 5 11-2m39 0 10 2" stroke="#b8a5c1" stroke-width="1"/>
+  </g>
+
+  <!-- A forest on one bank, a hamlet on the other. -->
+  <use href="#fir" transform="translate(59 75) scale(.66)"/>
+  <use href="#fir" transform="translate(72 72) scale(1.06)"/>
+  <use href="#fir" transform="translate(85 69) scale(.85)"/>
+  <use href="#fir" transform="translate(96 70) scale(1.36)"/>
+  <use href="#fir" transform="translate(109 72) scale(.83)"/>
+  <use href="#fir" transform="translate(351 71) scale(.63)"/>
+  <g stroke="#806c8d" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.05">
+    <path d="m275 58 9-9 9 10v9l-18-1z" fill="#eee5f0"/>
+    <path d="m284 49 13 2 9 9-13-1z" fill="#9f89ad"/>
+    <path d="m293 59 13 1v7l-13 1z" fill="#c9b7d2"/>
+    <path d="m273 59 11-12 11 12m-15 8v-5q2-3 4 0v5" />
+    <path d="m304 55 13-13 11 14v11l-24 1z" fill="#efe7f2"/>
+    <path d="m317 42 14 1 13 14-16-1z" fill="#a590b2"/>
+    <path d="m328 56 16 1v9l-16 1z" fill="#cbb9d5"/>
+    <path d="m302 56 15-16 13 16m-13-7v18m-11-9 20 1m-18 0 7 8m10-7-6 7m14-7 2 .2m5-.2 2 .2m-43 3 2 .2" stroke-width=".95"/>
+    <path d="M327 43v-6l4 .5V44" fill="#c0aec9"/>
+  </g>
+
+  <!-- The stream spills over the cliff; the lower strokes dissolve into mist. -->
+  <path d="m134 76 7-.6-9 3-3 2 2 13-1 21 2 20-6 4-4-5 1-31-2-21 7-3z" fill="url(#water)"/>
+  <path d="m136 76-10 4q-4 1-3 6l2 17-.6 17m5-39-.8 3 1.4 13-.4 14" stroke="#a2b6c2" stroke-linecap="round" stroke-width=".95"/>
+  <path d="m126 87 1.6 17-.8 24" stroke="#fcf9fc" stroke-linecap="round" stroke-width="1.3"/>
+  <g stroke="#c8b8d0" stroke-linecap="round" stroke-width=".9">
+    <path d="M83 118h13m-7 4h15m11 11h8m9 1h7m8-14h20m-10 4h18m169-25h19m-10 4h22"/>
+    <path d="M229 32q3-3 6-.5 1.5-4 5-4m4 11q2-2 4 0 1-3 4-3"/>
+  </g>
+</svg>

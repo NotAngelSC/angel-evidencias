@@ -49,6 +49,30 @@
 .chapter-ornament::after { transform: scaleX(-1); }
 .chapter-ornament img { width: clamp(208px, 31vw, 364px); height: auto; flex: none; }
 
+.shelf > .wrap { position: relative; }
+.flight-ornament,
+.closing-landscape { pointer-events: none; user-select: none; }
+.flight-ornament {
+  position: absolute;
+  right: clamp(10px, 7%, 92px);
+  top: 0;
+  transform: translateY(-52%);
+  width: clamp(102px, 12vw, 164px);
+}
+.flight-ornament img,
+.closing-landscape img { display: block; width: 100%; height: auto; }
+.projects:has(.closing-landscape) { padding-bottom: 0; }
+.closing-landscape {
+  width: min(78%, 370px);
+  margin: clamp(34px, 4vw, 58px) auto clamp(16px, 2vw, 27px);
+}
+
+@keyframes dragon-glide {
+  0% { transform: translate(-33%, 12%) rotate(-6deg); }
+  67% { transform: translate(-7%, -8%) rotate(2deg); }
+  100% { transform: translate(0, 0) rotate(0); }
+}
+
 @keyframes album-settle {
   from { opacity: .35; transform: translateY(9px) rotate(0deg); }
   to { opacity: 1; transform: translateY(0) rotate(3deg); }
@@ -63,6 +87,9 @@
   to { stroke-dashoffset: 0; }
 }
 @media (prefers-reduced-motion: no-preference) {
+  .flight-ornament.is-visible img {
+    animation: dragon-glide 1.35s cubic-bezier(.25,.6,.35,1) both;
+  }
   .hero-album .print { animation: album-settle .7s ease-out both; }
   .chess-stamp { animation: knight-arrives .54s .26s ease-out both; }
   .section-heading.is-visible .leaf-stem {
@@ -84,5 +111,6 @@
   .celaya-clock [data-hand="second"] { visibility: hidden; }
 }
 @media print {
-  .celaya-clock, .chess-stamp, .leaf-trace, .chapter-ornament { display: none; }
+  .celaya-clock, .chess-stamp, .leaf-trace, .chapter-ornament,
+  .flight-ornament, .closing-landscape { display: none; }
 }

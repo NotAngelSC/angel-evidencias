@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 87" fill="none">
+  <defs>
+    <linearGradient id="wing" x1="54" y1="11" x2="99" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e7e0f1"/>
+      <stop offset=".53" stop-color="#b1b5da"/>
+      <stop offset="1" stop-color="#9386b1"/>
+    </linearGradient>
+    <linearGradient id="scales" x1="99" y1="37" x2="106" y2="73" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e2edf1"/>
+      <stop offset=".42" stop-color="#bdc9df"/>
+      <stop offset="1" stop-color="#9a8caf"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#aa98b7" opacity=".65">
+      <path d="M5 42q11-2 24 1m-9-8 18 2"/>
+      <path d="M38 81q11 4 22 2" stroke-width=".75"/>
+    </g>
+    <!-- Raised far wing and the feet tucked into the slipstream. -->
+    <path d="M100 56q11-17 16-32 9-12 22-18-6 10-6 19-7 0-10 12-6-1-11 13l-3 11Z"
+          fill="#d4cde5" stroke="#8d809e" stroke-width="1.4"/>
+    <path d="M106 52q9-15 11-27l17-15m-17 15q5-4 14 0" stroke="#aca1c0"/>
+    <g fill="#a89bbd" stroke="#766983" stroke-width="1.3">
+      <path d="M89 62q-3 9-12 9l-5-2 2 4-5 2q7 2 17-3l10-7Z"/>
+      <path d="M116 55q5 3 8 7l9-1 4-4-1 5-6 3q-8 4-16-4Z"/>
+    </g>
+    <!-- A single sweep connects the tapering tail, neck, brow and muzzle. -->
+    <path d="M15 54c12 17 25 23 44 13 14-7 21-19 38-20 13-1 23 1 30-6l8-10
+             -5-9q6 0 12 7 6-2 10 3l3 5 8 1q6-1 7 2 1 4-5 7-6 3-14 1
+             -5 0-9 5c-12 15-30 17-47 14-12-2-19 1-31 7-22 11-41 3-49-20Z"
+          fill="url(#scales)" stroke="#6e637f" stroke-width="1.7"/>
+    <path d="M130 55q10-6 15-12 3 2 8 3 9 2 15-2-3 4-10 5l-9-1q-4 0-7 5-6 6-12 8Z"
+          fill="#e9e6ee"/>
+    <path d="M96 64q-4 7-10 11l-8 1-4-3 1 4-5 1 7 2q9 0 17-6l8-7"
+          fill="#b6b2cc" stroke="#766983" stroke-width="1.35"/>
+    <path d="M136 35q-9-2-13-11 7 1 13 5l-1-9q6 4 8 10" fill="#c5cfdf" stroke="#766983" stroke-width="1.3"/>
+    <path d="m127 27 9 5" stroke="#e9e5f0"/>
+    <path d="M133 40q-7 0-12-3 4 7 12 8" fill="#b9aecd" stroke="#817492" stroke-width="1.1"/>
+    <path d="M147 36q3-3 6 0-1 5-4 4-2-1-2-4Z" fill="#4c465e"/>
+    <circle cx="150.7" cy="36.2" r="1" fill="#fffaf7"/>
+    <path d="m164 40 1 .2m-7 4q5 1 9-2" stroke="#74647f" stroke-width="1.1"/>
+    <!-- Scalloped wing membrane with three lightly etched spars. -->
+    <path d="M106 56C96 47 85 23 72 14 59 8 49 5 35 4c11 10 16 18 17 28
+             10-3 16 1 20 13 7-3 14 0 18 10 5-2 11 0 15 6"
+          fill="url(#wing)" stroke="#706480" stroke-width="1.7"/>
+    <path d="M38 6q16 5 33 10m0 0q-9 4-18 15m18-15q2 12 1 27m-1-27q13 17 19 37"
+          stroke="#8f83a6" stroke-width="1.15"/>
+    <path d="M44 8q13 2 27 9 12 9 22 25" stroke="#f4ecf4" stroke-width="1.4"/>
+    <path d="M30 68q14 12 31 4m48-11q8 0 15-4" stroke="#f0eaf3" stroke-width="1.3"/>
+  </g>
+</svg>
