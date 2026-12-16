@@ -58,21 +58,79 @@
       </svg>
     </time>`);
 
-  const heading = document.querySelector('#bit-title');
-  if (heading) {
+  function illustrateHeading(selector, motif, drawing) {
+    const heading = document.querySelector(selector);
+    if (!heading) return;
+    const label = document.createElement('span');
+    label.append(...heading.childNodes);
+    heading.append(label);
+    heading.classList.add('illustrated-heading');
     heading.insertAdjacentHTML('beforeend', `
-      <svg class="leaf-trace" aria-hidden="true" focusable="false" viewBox="0 0 102 58" fill="none">
-        <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-          <path class="leaf-stem" pathLength="100" d="M3 49h18l10-10c12-5 25-14 36-29" stroke-width="1.8"/>
-          <path d="M32 39c-4-8-2-15 1-22 6 6 7 13-1 22Zm11-6c7-8 15-10 23-8-4 7-12 10-23 8ZM48 28c-2-7-1-15 3-20 4 6 4 14-3 20Zm9-9c4-9 10-13 18-13-3 7-9 12-18 13Z" fill="#dccde8" stroke-width="1.25"/>
-          <path d="M6 54h17l7-7h19l5-5h13" stroke-width="1" opacity=".72"/>
-          <circle cx="4" cy="54" r="1.9" fill="#faf8fc"/><circle cx="69" cy="42" r="2.4" fill="#faf8fc"/>
-          <g transform="translate(87 19)" stroke-width="1.15">
-            ${[0,60,120,180,240,300].map(angle => '<path transform="rotate(' + angle + ')" d="M0 0v-8m0 2.5-2-1.6M0-5.5l2-1.6"/>').join('')}
-          </g>
-        </g>
-      </svg>`);
+      <svg class="heading-art ${motif}" aria-hidden="true" focusable="false"
+           viewBox="0 0 108 72" fill="none" stroke="currentColor" stroke-width="2"
+           stroke-linecap="round" stroke-linejoin="round">${drawing}</svg>`);
   }
+
+  illustrateHeading('#bit-title', 'leaf-trace', `
+    <path d="M4 57h17l12-12M13 64h14l9-9h23l8-8h9" stroke="#a289b8"/>
+    <circle cx="5" cy="57" r="3" fill="#ffdeac"/><circle cx="77" cy="47" r="3" fill="#b0e2d5"/>
+    <path d="M33 44Q22 32 30 16q13 10 3 28Z" fill="#aedcd6"/>
+    <path d="M39 41Q53 24 69 32 59 46 39 41Z" fill="#d7bce9"/>
+    <path d="M47 32Q41 17 53 6q9 15-6 26Z" fill="#eeb9d0"/>
+    <path d="M55 23Q59 6 79 6 74 21 55 23Z" fill="#a9d9c8"/>
+    <path d="M31 28l2 16m24-9-16 6m10-23-4 13m11-10 11-9" stroke-width="1.3" opacity=".7"/>
+    <path class="leaf-stem" pathLength="100" d="M21 57Q31 45 43 37T63 16" stroke-width="2.8"/>
+    <g transform="translate(88 29)" stroke="#697ca3" stroke-width="1.95">
+      <path id="ice-petal" d="M0 0v-16m-4 4 4 4 4-4"/>
+      <use href="#ice-petal" transform="rotate(60)"/><use href="#ice-petal" transform="rotate(120)"/>
+      <use href="#ice-petal" transform="rotate(180)"/><use href="#ice-petal" transform="rotate(240)"/>
+      <use href="#ice-petal" transform="rotate(300)"/>
+      <path d="m0-5 4 3v4L0 5l-4-3v-4Z" fill="#e5f5fe"/>
+    </g>
+    <path d="m15 23 2 6 5 2-5 2-2 6-2-6-5-2 5-2Z" fill="#ffd692" stroke="#b17f80" stroke-width="1.3"/>
+    <circle cx="61" cy="62" r="2" fill="#a78bb8" stroke="none"/>`);
+
+  illustrateHeading('#proof-title', 'medal-trace', `
+    <g id="award-laurel" stroke-width="1.8">
+      <path d="M31 60Q10 49 13 24"/>
+      <path d="M13 31Q5 21 14 12q6 9-1 19Zm3 12Q3 39 3 28q9 1 13 15Zm8 11Q10 55 7 45q12-1 17 9Z" fill="#acdace"/>
+      <path d="M16 43q-1-11 9-16 2 11-9 16Zm9 11q-5-9 3-16 5 9-3 16Z" fill="#d0beeb"/>
+    </g>
+    <use href="#award-laurel" transform="translate(108) scale(-1 1)"/>
+    <path d="m42 37-10 27 12-4 5 8 7-24 6 24 6-8 10 4-12-29Z" fill="#ad8dc9"/>
+    <path d="m44 45-5 13 5-2 3 4 4-12m8 0 5 12 3-5 5 3-6-14" stroke="none" fill="#f7cce5"/>
+    <circle cx="54" cy="28.5" r="23.5" fill="#ffdb9e"/>
+    <circle cx="54" cy="28.5" r="19" fill="#f7f1ff" stroke="#b38085" stroke-width="1.6"/>
+    <path d="m54 12 5 11 12 1-9 9 2 11-10-6-11 6 3-11-9-9 12-1Z" fill="#ddc5f9"/>
+    <path d="m54 14 1 15-14-4 9-1Zm1 15 7 12-8-5-8 5Z" fill="#8870b0" stroke="none"/>
+    <path d="m54 14 4 11h10l-13 4Z" fill="#fff" stroke="none"/>
+    <path d="m84 4 2 5 5 2-5 2-2 5-2-5-5-2 5-2Zm-58 6 1 4 4 1-4 1-1 4-1-4-4-1 4-1Z" fill="#ffda96" stroke="#bd8d87" stroke-width="1.2"/>`);
+
+  illustrateHeading('#projects-title', 'code-trace', `
+    <path d="M5 37h10l8 8h16M11 28h10l9 9" stroke="#9b81b5"/>
+    <circle cx="5" cy="37" r="2.8" fill="#b5e0df"/><circle cx="11" cy="28" r="2.8" fill="#f8c8dd"/>
+    <rect x="25" y="13" width="65" height="42" rx="5" fill="#cbb8e3" stroke-width="2.5"/>
+    <rect x="30" y="18" width="55" height="32" rx="2" fill="#554267"/>
+    <path d="m49 27-8 7 8 7m17-14 8 7-8 7" stroke="#aef3e4" stroke-width="3.3"/>
+    <path d="m61 23-7 22" stroke="#ffce9d" stroke-width="3.3"/>
+    <path d="M25 54h65l8 7-4 3H21l-4-3Z" fill="#eee3ff" stroke-width="2.35"/>
+    <path d="M18 61h79M48 55l3 3h13l3-3" stroke-width="1.6"/>
+    <path d="M83 26Q81 13 93 4q3 14-10 22Zm0 0q7-13 22-11-5 11-22 11Z" fill="#a7e3ce"/>
+    <path d="m80 30 11-13m-6 8 10-4" stroke-width="1.55"/>
+    <path d="m17 5 2 6 6 2-6 2-2 6-2-6-6-2 6-2Zm81 31 1 4 4 1-4 1-1 4-1-4-4-1 4-1Z" fill="#ffe0a5" stroke="#b88482" stroke-width="1.4"/>`);
+
+  illustrateHeading('#contacto h2', 'plane-trace', `
+    <path d="M3 51q18 16 30 1c10-13-9-19-8-7 1 16 27 17 36-3" stroke="#eccff4" stroke-width="2.2" stroke-dasharray="3 5"/>
+    <path d="M39 30 102 7 83 54 65 42l-8 10-1-16Z" fill="#fbf0ff"/>
+    <path d="M56 36 102 7 65 42l-8 10Z" fill="#a78bc4"/>
+    <path d="M65 42 102 7 83 54Z" fill="#acdeda"/>
+    <path d="M92 25 83 47" stroke="#f6fffe" stroke-width="1.6"/>
+    <path d="M14 18 29 8l18 6M78 63l13-4 12 5" stroke-width="1.2" stroke="#ae95cf"/>
+    <g fill="#ffd89b" stroke="none">
+      <path d="m14 10 2 6 6 2-6 2-2 6-2-6-6-2 6-2Zm77 42 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+      <circle cx="29" cy="8" r="2.4"/><circle cx="47" cy="14" r="2"/>
+      <circle cx="78" cy="63" r="2"/><circle cx="103" cy="64" r="1.6"/>
+    </g>`);
 
   const clock = album.querySelector('.celaya-clock');
   const readout = clock.querySelector('.clock-readout');

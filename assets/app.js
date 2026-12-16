@@ -87,6 +87,84 @@
     document.querySelectorAll('main > section[id]').forEach(section => activeSection.observe(section));
   }
 
+  const albums = new Map();
+  document.querySelectorAll('[data-album]').forEach(album => {
+    const track = album.querySelector('.photo-track');
+    const links = [...track.querySelectorAll('.evidence-link')];
+    const caption = album.querySelector('.album-caption');
+    const switcher = album.querySelector('.photo-switch');
+    const thumbs = [];
+    let selected = 0;
+
+    function select(index) {
+      selected = (index + links.length) % links.length;
+      const active = links[selected];
+      links.forEach(link => { link.hidden = link !== active; });
+      thumbs.forEach((thumb, i) => thumb.setAttribute('aria-pressed', String(i === selected)));
+      caption.textContent = active.dataset.caption;
+      if (switcher) {
+        const location = document.createElement('span');
+        location.textContent = active.dataset.detail;
+        caption.append(location);
+        switcher.querySelector('.album-count').textContent = (selected + 1) + '/' + links.length;
+        switcher.setAttribute('aria-label', 'Mostrar foto de portada · ' + links[(selected + 1) % links.length].dataset.caption);
+      }
+    }
+
+    if (switcher) {
+      switcher.hidden = false;
+    } else {
+      const controls = document.createElement('div');
+      controls.className = 'album-controls';
+      controls.innerHTML = `
+        <button type="button" data-step="-1" aria-label="Foto anterior">‹</button>
+        <button type="button" data-step="1" aria-label="Foto siguiente">›</button>`;
+      links.forEach((link, index) => {
+        const thumb = document.createElement('button');
+        thumb.type = 'button';
+        thumb.className = 'album-thumb';
+        thumb.setAttribute('aria-label', 'Foto ' + (index + 1) + ' de ' + links.length + ' · ' + link.dataset.caption);
+        const preview = link.querySelector('img').cloneNode();
+        preview.alt = '';
+        thumb.append(preview);
+        thumb.addEventListener('click', () => select(index));
+        controls.insertBefore(thumb, controls.lastElementChild);
+        thumbs.push(thumb);
+      });
+      album.querySelector('.album-bar').append(controls);
+    }
+    album.querySelectorAll('[data-step]').forEach(button => {
+      button.addEventListener('click', () => select(selected + Number(button.dataset.step)));
+    });
+    album.addEventListener('keydown', event => {
+      if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+      event.preventDefault();
+      select(selected + (event.key === 'ArrowRight' ? 1 : -1));
+      if (track.contains(event.target)) links[selected].focus({preventScroll: true});
+      if (thumbs.includes(event.target)) thumbs[selected].focus({preventScroll: true});
+    });
+
+    let start;
+    track.addEventListener('touchstart', event => {
+      start = event.touches.length === 1 ? event.touches[0] : null;
+    }, {passive: true});
+    track.addEventListener('touchcancel', () => { start = null; });
+    track.addEventListener('touchend', event => {
+      if (!start) return;
+      const end = event.changedTouches[0];
+      const distance = end.clientX - start.clientX;
+      const vertical = Math.abs(end.clientY - start.clientY);
+      start = null;
+      if (Math.abs(distance) < 38 || Math.abs(distance) < vertical * 1.5) return;
+      if (event.cancelable) event.preventDefault();
+      select(selected + (distance < 0 ? 1 : -1));
+    }, {passive: false});
+    album.classList.add('album-ready');
+    album.setAttribute('aria-roledescription', 'carrusel');
+    select(0);
+    albums.set(album, {links, select});
+  });
+
   const viewer = document.querySelector('.viewer');
   if (!viewer || typeof viewer.showModal !== 'function') return;
   document.documentElement.classList.add('has-viewer');
@@ -111,7 +189,7 @@
     meta.textContent = record
       ? record.querySelector('.record-type').textContent + ' · ' + record.querySelector('.record-info p').textContent
       : 'Álbum';
-    image.alt = record ? 'Constancia de ' + title.textContent : title.textContent;
+    image.alt = record ? 'Constancia de ' + title.textContent : link.querySelector('img')?.alt || title.textContent;
     image.src = link.href;
     full.href = link.href;
     controls.hidden = gallery.length < 2;
@@ -128,7 +206,11 @@
     event.preventDefault();
     opener = link;
     gallery = [];
-    if (link.dataset.record) {
+    const album = albums.get(link.closest('[data-album]'));
+    if (album) {
+      gallery = album.links;
+      current = gallery.indexOf(link);
+    } else if (link.dataset.record) {
       const group = link.closest('.records') ? cards.filter(card => !card.hidden) : cards;
       gallery = group.map(card => card.querySelector('.record-link'));
       current = gallery.findIndex(anchor => anchor.dataset.record === link.dataset.record);
@@ -158,7 +240,14 @@
     if (viewer.open) return;
     image.removeAttribute('src');
     full.removeAttribute('href');
-    if (opener) opener.focus({preventScroll: true});
+    if (opener) {
+      const album = albums.get(opener.closest('[data-album]'));
+      if (album) {
+        album.select(current);
+        opener = gallery[current];
+      }
+      opener.focus({preventScroll: true});
+    }
     opener = null;
     gallery = [];
   });

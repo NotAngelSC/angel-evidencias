@@ -35,15 +35,22 @@
   transform: rotate(-12deg);
   filter: drop-shadow(1px 3px 2px #493a532d);
 }
-.leaf-trace {
-  display: inline-block;
-  width: 1.57em;
-  height: .91em;
-  margin-inline-start: .16em;
-  vertical-align: -.04em;
-  overflow: visible;
-  color: #8d739c;
+.illustrated-heading {
+  display: flex;
+  align-items: center;
+  gap: .21em;
+  width: fit-content;
 }
+.heading-art {
+  flex: none;
+  width: 1.55em;
+  height: auto;
+  color: #705788;
+  pointer-events: none;
+  user-select: none;
+}
+.plane-trace { width: 1.75em; color: #f6e8ff; }
+.medal-trace { width: 1.35em; }
 
 .stories { padding-top: clamp(20px, 2vw, 32px); }
 .chapter-ornament,
@@ -168,6 +175,10 @@
   from { stroke-dashoffset: 100; }
   to { stroke-dashoffset: 0; }
 }
+@keyframes reveal-sketch {
+  from { opacity: 0; transform: translate(-.12em,.08em) rotate(-6deg); }
+  to { opacity: 1; transform: none; }
+}
 @media (prefers-reduced-motion: no-preference) {
   .city-ornament.is-visible .city-transit { animation: transit 2.1s .3s ease-in-out both; }
   .clock-readout { animation: sync-display .4s .52s ease-out; }
@@ -180,10 +191,17 @@
   .flight-ornament.is-visible .flight-trail { animation: frost-trail 2.85s ease-out both; }
   .hero-album .print { animation: album-settle .7s ease-out both; }
   .chess-stamp { animation: knight-arrives .54s .26s ease-out both; }
+  .is-visible .heading-art {
+    animation: reveal-sketch .72s .16s ease-out both;
+  }
   .section-heading.is-visible .leaf-stem {
     stroke-dasharray: 100;
     animation: sketch-branch .95s .06s ease-out both;
   }
+}
+@media (min-width: 681px) and (max-width: 821px) {
+  .shelf .section-heading { flex-wrap: wrap; gap: 12px; }
+  .shelf .section-aside { max-width: 100%; }
 }
 @media (min-width: 681px) and (max-width: 1024px) {
   .celaya-clock { top: -23px; right: -22px; }
@@ -195,10 +213,14 @@
   .flight-ornament img { margin-right: 2%; width: clamp(120px, 27vw, 145px); }
   .flight-trail { width: 60%; transform-origin: right; transform: scaleY(1.55); }
   .celaya-clock { top: -17px; right: -30px; width: clamp(75px, 21vw, 90px); }
-  .chess-stamp { left: -23px; bottom: 19%; width: 52px; }
-  .leaf-trace { width: 1.35em; }
+  .chess-stamp { left: -23px; bottom: max(19%, 78px); width: 52px; }
+  #proof-title.illustrated-heading { font-size: clamp(1.82rem, 8.65vw, 3.15rem); }
+  #projects-title.illustrated-heading,
+  footer h2.illustrated-heading { font-size: clamp(1.65rem, 8.35vw, 3.15rem); }
+  .heading-art { width: 1.4em; }
+  .medal-trace { width: 1.24em; }
 }
 @media print {
-  .celaya-clock, .chess-stamp, .leaf-trace, .chapter-ornament,
+  .celaya-clock, .chess-stamp, .heading-art, .chapter-ornament,
   .flight-ornament, .city-ornament, .closing-landscape { display: none; }
 }
