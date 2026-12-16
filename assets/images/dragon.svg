@@ -1,51 +1,173 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 87" fill="none">
+<svg id="play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 124" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <defs>
-    <linearGradient id="wing" x1="54" y1="11" x2="99" y2="62" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#e7e0f1"/>
-      <stop offset=".53" stop-color="#b1b5da"/>
-      <stop offset="1" stop-color="#9386b1"/>
+    <linearGradient id="aether" x2=".25" y2="1">
+      <stop stop-color="#edfcff"/>
+      <stop offset=".35" stop-color="#a9e5ec"/>
+      <stop offset=".73" stop-color="#91b8df"/>
+      <stop offset="1" stop-color="#837bb6"/>
     </linearGradient>
-    <linearGradient id="scales" x1="99" y1="37" x2="106" y2="73" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#e2edf1"/>
-      <stop offset=".42" stop-color="#bdc9df"/>
-      <stop offset="1" stop-color="#9a8caf"/>
+    <linearGradient id="pearl" x1=".3" y1="0" x2=".7" y2="1">
+      <stop stop-color="#fffefd"/>
+      <stop offset=".32" stop-color="#d6f6ff"/>
+      <stop offset=".64" stop-color="#9ccce6"/>
+      <stop offset="1" stop-color="#a29acb"/>
     </linearGradient>
+    <linearGradient id="frost" x2=".1" y2="1">
+      <stop stop-color="#ceeff9"/>
+      <stop offset=".48" stop-color="#94c6e2"/>
+      <stop offset="1" stop-color="#9183bd"/>
+    </linearGradient>
+    <linearGradient id="sail" x1=".1" y1=".1" x2=".75" y2="1">
+      <stop stop-color="#d5efff"/>
+      <stop offset=".4" stop-color="#a4d9ec"/>
+      <stop offset=".72" stop-color="#b5bfed"/>
+      <stop offset="1" stop-color="#d9c9ed"/>
+    </linearGradient>
+    <linearGradient id="amber" x2=".2" y2="1">
+      <stop stop-color="#fff9c8"/>
+      <stop offset=".53" stop-color="#ffd395"/>
+      <stop offset="1" stop-color="#e7967e"/>
+    </linearGradient>
+    <linearGradient id="eye" x2=".1" y2="1">
+      <stop stop-color="#2e355d"/>
+      <stop offset=".48" stop-color="#1589ae"/>
+      <stop offset="1" stop-color="#65ffde"/>
+    </linearGradient>
+    <linearGradient id="haze" x1="88" x2="112" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="seam">
+      <rect x="75" y="35" width="130" height="70" fill="url(#haze)"/>
+    </mask>
+    <path id="star" d="M0-6Q.8-.7 5 0 .7.7 0 6-.7.7-5 0-.7-.7 0-6Z"/>
+    <style>
+      @keyframes downstroke {
+        0%,100% { transform: rotate(0); }
+        41% { transform: rotate(-22deg) skewX(2deg) scale(.91,.66); }
+        71% { transform: rotate(-11deg) skewX(10deg) scale(.92,.85); }
+      }
+      @keyframes feathers {
+        0%,100% { transform: rotate(0); }
+        31% { transform: rotate(6deg); }
+        66% { transform: rotate(-10deg); }
+      }
+      @keyframes far-stroke {
+        0%,100% { transform: rotate(0); }
+        45% { transform: rotate(19deg) scale(.91,.59); }
+        80% { transform: rotate(6deg) scale(.94,.87); }
+      }
+      @keyframes streamer {
+        0%,100% { transform: rotate(0); }
+        38% { transform: rotate(-8deg); }
+        77% { transform: rotate(4deg); }
+      }
+      @keyframes tail-fin {
+        0%,100% { transform: rotate(0); }
+        45% { transform: rotate(12deg); }
+        82% { transform: rotate(-10deg); }
+      }
+      @keyframes glimmer {
+        0%,100% { opacity: .9; }
+        50% { opacity: .15; }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        svg:target .wing { transform-origin: 138px 72px; animation: downstroke .66s ease-in-out 5; }
+        svg:target .tips { transform-origin: 74px 21px; animation: feathers .66s ease-in-out 5; }
+        svg:target .far { transform-origin: 136px 66px; animation: far-stroke .66s ease-in-out 5; }
+        svg:target .tail { transform-origin: 112px 83px; animation: streamer 1.1s ease-in-out 3; }
+        svg:target .fin { transform-origin: 34px 78px; animation: tail-fin 1.1s ease-in-out 3; }
+        svg:target .stardust { animation: glimmer .82s ease-in-out 4; }
+      }
+    </style>
   </defs>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <g stroke="#aa98b7" opacity=".65">
-      <path d="M5 42q11-2 24 1m-9-8 18 2"/>
-      <path d="M38 81q11 4 22 2" stroke-width=".75"/>
+
+  <g class="stardust">
+    <use href="#star" transform="translate(15 40) scale(.85)" fill="#e6a775"/>
+    <use href="#star" transform="translate(64 109) scale(.68)" fill="#b8a2d7"/>
+    <use href="#star" transform="translate(131 15) scale(.8)" fill="#6ebccc"/>
+    <use href="#star" transform="translate(220 79) scale(.95)" fill="#eeb680"/>
+    <circle cx="31" cy="38" r="1.4" fill="#91cadf"/>
+    <circle cx="119" cy="108" r="1.7" fill="#d9a3b8"/>
+    <circle cx="205" cy="84" r="1.25" fill="#86b8d5"/>
+  </g>
+
+  <!-- The small leading wing sits behind the neck. -->
+  <g class="far" stroke="#665d8a" stroke-width="1.7">
+    <path fill="url(#frost)" d="M120 67C134 48 135 26 150 17Q160 10 177 6C164 17 164 27 166 35Q154 34 152 48Q144 48 142 66Z"/>
+    <path fill="#b7dfec" d="M128 59C144 36 135 23 177 6Q162 7 149 13C132 22 132 44 119 57Z"/>
+    <path d="M151 17Q157 20 166 35M151 17Q148 33 152 48" stroke="#9182ad" stroke-width="1.35"/>
+    <path d="M137 37Q142 15 169 9" stroke="#f8ffff" stroke-width="2.1"/>
+  </g>
+
+  <g stroke="#5a557f" stroke-width="1.8">
+    <path fill="#8d91bf" d="M134 76Q129 94 115 96L104 97 96 103 97 99 92 101Q92 94 101 93L113 88 118 78ZM162 67Q174 74 184 71L188 67 189 71Q195 69 194 75C191 80 178 87 157 80Z"/>
+    <path d="M191 75Q190 72 187 74M98 99L102 96" stroke="#f7e3c0" stroke-width="1.25"/>
+    <g class="tail">
+      <path fill="#8c9fd0" d="M96 73L88 68 89 76 79 73 83 80 72 79 76 84 63 85 69 89 59 93 88 88 104 78Z" stroke-width="1.35"/>
+      <path fill="url(#frost)" d="M117 67C84 67 63 111 32 75 45 110 79 96 98 90Q111 86 123 89"/>
+      <path d="M39 86C63 108 92 81 110 80" stroke="#f3fcff" stroke-width="2.1"/>
+      <path d="M58 88Q68 88 79 81M89 77L94 75" stroke="#d1fcf4" stroke-width="1.3"/>
+      <g class="fin">
+        <path fill="url(#aether)" d="M38 82C22 78 9 62 6 48Q17 54 25 55C29 65 33 69 37 70Q27 60 34 48 38 60 43 65 45 76 38 82Z"/>
+        <path fill="#ecffff" stroke="#6b8cb3" stroke-width="1.2" d="M33 74Q22 68 17 58L31 64 37 70 31 58 39 65 40 77Z"/>
+        <path fill="url(#amber)" stroke="#ae7d83" stroke-width="1.2" d="M32 74 37 70 42 75 38 81Z"/>
+      </g>
     </g>
-    <!-- Raised far wing and the feet tucked into the slipstream. -->
-    <path d="M100 56q11-17 16-32 9-12 22-18-6 10-6 19-7 0-10 12-6-1-11 13l-3 11Z"
-          fill="#d4cde5" stroke="#8d809e" stroke-width="1.4"/>
-    <path d="M106 52q9-15 11-27l17-15m-17 15q5-4 14 0" stroke="#aca1c0"/>
-    <g fill="#a89bbd" stroke="#766983" stroke-width="1.3">
-      <path d="M89 62q-3 9-12 9l-5-2 2 4-5 2q7 2 17-3l10-7Z"/>
-      <path d="M116 55q5 3 8 7l9-1 4-4-1 5-6 3q-8 4-16-4Z"/>
+
+    <!-- An arched back, a pearl belly and a curled forepaw. -->
+    <g mask="url(#seam)">
+      <path fill="url(#pearl)" d="M88 79C100 66 117 57 138 60 157 63 167 54 177 41L197 58Q187 62 177 75C161 96 139 96 115 89Q102 86 88 92"/>
+      <path fill="#fbf5fc" stroke="none" d="M88 90Q108 80 122 82C152 88 168 72 180 54L195 57C178 63 173 97 128 90Q107 85 88 90Z"/>
     </g>
-    <!-- A single sweep connects the tapering tail, neck, brow and muzzle. -->
-    <path d="M15 54c12 17 25 23 44 13 14-7 21-19 38-20 13-1 23 1 30-6l8-10
-             -5-9q6 0 12 7 6-2 10 3l3 5 8 1q6-1 7 2 1 4-5 7-6 3-14 1
-             -5 0-9 5c-12 15-30 17-47 14-12-2-19 1-31 7-22 11-41 3-49-20Z"
-          fill="url(#scales)" stroke="#6e637f" stroke-width="1.7"/>
-    <path d="M130 55q10-6 15-12 3 2 8 3 9 2 15-2-3 4-10 5l-9-1q-4 0-7 5-6 6-12 8Z"
-          fill="#e9e6ee"/>
-    <path d="M96 64q-4 7-10 11l-8 1-4-3 1 4-5 1 7 2q9 0 17-6l8-7"
-          fill="#b6b2cc" stroke="#766983" stroke-width="1.35"/>
-    <path d="M136 35q-9-2-13-11 7 1 13 5l-1-9q6 4 8 10" fill="#c5cfdf" stroke="#766983" stroke-width="1.3"/>
-    <path d="m127 27 9 5" stroke="#e9e5f0"/>
-    <path d="M133 40q-7 0-12-3 4 7 12 8" fill="#b9aecd" stroke="#817492" stroke-width="1.1"/>
-    <path d="M147 36q3-3 6 0-1 5-4 4-2-1-2-4Z" fill="#4c465e"/>
-    <circle cx="150.7" cy="36.2" r="1" fill="#fffaf7"/>
-    <path d="m164 40 1 .2m-7 4q5 1 9-2" stroke="#74647f" stroke-width="1.1"/>
-    <!-- Scalloped wing membrane with three lightly etched spars. -->
-    <path d="M106 56C96 47 85 23 72 14 59 8 49 5 35 4c11 10 16 18 17 28
-             10-3 16 1 20 13 7-3 14 0 18 10 5-2 11 0 15 6"
-          fill="url(#wing)" stroke="#706480" stroke-width="1.7"/>
-    <path d="M38 6q16 5 33 10m0 0q-9 4-18 15m18-15q2 12 1 27m-1-27q13 17 19 37"
-          stroke="#8f83a6" stroke-width="1.15"/>
-    <path d="M44 8q13 2 27 9 12 9 22 25" stroke="#f4ecf4" stroke-width="1.4"/>
-    <path d="M30 68q14 12 31 4m48-11q8 0 15-4" stroke="#f0eaf3" stroke-width="1.3"/>
+    <path d="M164 75Q167 79 172 78M158 80Q161 85 163 84M151 84Q153 87 155 88" stroke="#9ca5c8" stroke-width="1.3"/>
+    <path fill="url(#pearl)" d="M124 82Q119 97 103 96L85 96 79 100 83 100 79 104 87 102Q105 107 117 100L135 91"/>
+    <path fill="#a8afd7" stroke="none" d="M126 87Q121 101 108 102L94 102Q115 99 126 87"/>
+    <path d="M86 96Q90 99 89 102M83 100H86" stroke="#9b7892" stroke-width="1.35"/>
+    <path fill="url(#pearl)" d="M151 79C153 89 160 99 177 95Q185 94 185 88L181 90 181 85 177 88Q165 90 165 78"/>
+    <path d="M159 87Q163 93 171 93" stroke="#fff" stroke-width="1.8"/>
+    <path fill="url(#amber)" stroke="#a3787a" stroke-width="1.1" d="M159 61Q165 72 179 72L182 67Q169 65 165 57Z"/>
+    <path fill="#55cdc9" stroke="#8f6a83" stroke-width="1.2" d="M174 72 179 70 182 75 178 81 174 77Z"/>
+    <path d="M177 74 178 76" stroke="#fff" stroke-width="1.4"/>
+  </g>
+
+  <!-- Horns, ears and crest frame the eye. -->
+  <g stroke="#574d79" stroke-width="1.75">
+    <path fill="url(#amber)" d="M194 34Q187 26 192 12Q199 23 206 26L205 35Z"/>
+    <path fill="url(#aether)" d="M182 32 168 13Q184 16 197 30L192 38Z"/>
+    <path fill="url(#pearl)" d="M172 53Q178 29 194 26 213 22 220 40L230 41Q237 42 234 49 230 59 210 61L195 60 184 66"/>
+    <path fill="#fff9f4" stroke="none" d="M180 56Q193 54 203 51C218 54 227 44 234 46Q235 54 220 58 211 61 198 58 190 56 180 65Z"/>
+    <path fill="#dcecfd" d="M186 47Q168 30 151 30 159 45 177 50L161 49Q167 59 181 58"/>
+    <path fill="#92cfdc" stroke="none" d="M181 47Q172 37 157 33 165 44 181 47ZM177 54L166 51 171 56Z"/>
+    <path fill="url(#amber)" d="M189 40Q171 28 174 12C183 27 190 28 197 32Z"/>
+    <path stroke="#c28482" stroke-width="1.25" d="M179 29 183 25M183 34 188 29"/>
+    <path d="M191 33Q180 27 177 19M198 28Q207 26 213 33" stroke="#fffefc" stroke-width="1.75"/>
+    <path fill="#635a88" stroke="none" d="M225 44Q229 42 230 45L228 47Z"/>
+    <path d="M210 51Q220 56 230 50" stroke-width="1.5"/>
+    <path fill="white" d="M213 52 216 56 218 53Z" stroke-width=".85"/>
+    <path d="M197 51Q194 41 199 37 206 32 212 39 216 45 210 50 205 55 197 51Z" fill="#fff"/>
+    <ellipse cx="205.6" cy="44" rx="7.1" ry="8.1" fill="url(#eye)" stroke-width="1.15"/>
+    <path d="M195 39Q204 31 213 39L210 34" stroke-width="2.1"/>
+    <ellipse cx="206.9" cy="43" rx="3.1" ry="5.8" fill="#172c50" stroke="none"/>
+    <circle cx="203.2" cy="40.7" r="2.65" fill="#fff" stroke="none"/>
+    <circle cx="209.4" cy="46.8" r="1.3" fill="#fff9e5" stroke="none"/>
+    <path d="M187 51 189 49M191 53 193 51" stroke="#e4a1ac" stroke-width="2.2"/>
+  </g>
+
+  <!-- The wrist leads; the scalloped outer vanes follow a fraction later. -->
+  <g class="wing" stroke="#5e5a86" stroke-width="1.85">
+    <g class="tips">
+      <path fill="url(#sail)" d="M89 24Q49 17 38 8 50 27 70 34L52 35Q65 44 86 45L77 49Q87 53 101 51Z"/>
+      <path fill="#edfcff" stroke="#7b88b4" stroke-width="1.2" d="M87 29Q64 26 43 12 66 19 86 19Z"/>
+    </g>
+    <path fill="url(#sail)" d="M139 72C128 48 109 18 86 14L42 8Q72 21 69 45 82 38 93 56 106 51 114 66 122 63 132 77Z"/>
+    <path fill="#fff" opacity=".32" stroke="none" d="M85 18Q76 27 70 44 94 38 93 56 97 35 85 18ZM88 21Q111 39 114 65L132 70Q107 34 88 21Z"/>
+    <path d="M56 12Q74 19 69 45M83 19Q75 27 69 45M83 19Q91 32 93 56M83 19Q104 31 114 66" stroke="#7c7aa9" stroke-width="1.45"/>
+    <path fill="url(#aether)" d="M138 76C129 72 118 53 105 39 92 24 73 18 36 6Q64 5 83 12L82 6 92 13C112 18 124 45 143 61"/>
+    <path fill="#84a3c8" stroke="none" d="M140 75Q132 72 122 54L134 64 130 52 145 65Z"/>
+    <path stroke="#f8ffff" stroke-width="2.1" d="M47 8Q68 9 83 15M90 17Q106 21 122 45"/>
+    <path fill="url(#amber)" stroke="#9e7890" stroke-width="1.2" d="M81 16 86 12 92 16 88 22Z"/>
+    <path d="M140 69 144 69 147 66M129 60 132 60" stroke="#e5ffff" stroke-width="1.65"/>
+    <path d="M79 35 82 30M89 42 87 37M100 44 97 39" stroke="#f4faff" stroke-width="1.5"/>
   </g>
 </svg>

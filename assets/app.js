@@ -65,10 +65,14 @@
         entries.forEach(({target, isIntersecting}) => {
           if (!isIntersecting) return;
           target.classList.add('is-visible');
+          // The SVGs have a static first frame. Start their short animation on entry.
+          const illustration = target.querySelector('img[data-animate]');
+          if (illustration) illustration.src += '#play';
           appear.unobserve(target);
         });
       }, {threshold: 0.08});
-      document.querySelectorAll('.reveal, .record, .flight-ornament, .city-ornament').forEach(element => appear.observe(element));
+      document.querySelectorAll('.reveal, .record, .chapter-ornament, .flight-ornament, .city-ornament, .closing-landscape')
+        .forEach(element => appear.observe(element));
     }
     const anchors = [...nav.querySelectorAll('a[href^="#"]')];
     const activeSection = new IntersectionObserver(entries => {
