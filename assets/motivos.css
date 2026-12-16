@@ -82,8 +82,9 @@
 .flight-ornament img {
   position: relative;
   flex: none;
-  width: clamp(129px, 17vw, 234px);
-  margin-right: 6%;
+  width: clamp(188px, 22vw, 302px);
+  margin-right: 5%;
+  --flight-distance: max(-53vw, -650px, calc(-89vw + 100% + 30px));
 }
 .flight-trail {
   width: 73%;
@@ -129,12 +130,13 @@
   .closing-landscape img { aspect-ratio: 3.45; }
 }
 
-@keyframes dragon-glide {
-  0% { transform: translate(calc(-1 * min(53vw, 680px)), 2%) rotate(-6deg); }
-  32% { transform: translate(calc(-1 * min(30vw, 380px)), -9%) rotate(2deg); }
-  60% { transform: translate(calc(-1 * min(13vw, 160px)), 5%) rotate(-3deg); }
-  84% { transform: translate(-12%, -5%) rotate(-2deg); }
-  100% { transform: none; }
+@keyframes rayquaza-glide {
+  0%   { transform: translate(var(--flight-distance), 4%) rotate(-4deg); }
+  23%  { transform: translate(calc(var(--flight-distance) * .70), -6%) rotate(2deg); }
+  49%  { transform: translate(calc(var(--flight-distance) * .38), 5%) rotate(3deg); }
+  75%  { transform: translate(calc(var(--flight-distance) * .10), -5%) rotate(-3deg); }
+  90%  { transform: translate(calc(var(--flight-distance) * .024), 1.5%) rotate(1deg); }
+  100% { transform: translate(0, 0); }
 }
 @keyframes frost-trail {
   from { clip-path: inset(-10% 90% -10% 0); opacity: 0; }
@@ -186,7 +188,7 @@
   .closed-lens, .mouth-grin { animation: show-smile .64s 1.12s ease-in-out; }
   .mouth-line { animation: hide-line .64s 1.12s ease-in-out; }
   .flight-ornament.is-visible img {
-    animation: dragon-glide 3.3s linear both;
+    animation: rayquaza-glide 3.3s linear both;
   }
   .flight-ornament.is-visible .flight-trail { animation: frost-trail 2.85s ease-out both; }
   .hero-album .print { animation: album-settle .7s ease-out both; }
@@ -210,7 +212,7 @@
 @media (max-width: 680px) {
   .chapter-ornament img { aspect-ratio: 2.35; }
   .closing-landscape img { aspect-ratio: 2.55; }
-  .flight-ornament img { margin-right: 2%; width: clamp(120px, 27vw, 145px); }
+  .flight-ornament img { width: clamp(144px, 35vw, 182px); }
   .flight-trail { width: 60%; transform-origin: right; transform: scaleY(1.55); }
   .celaya-clock { top: -17px; right: -30px; width: clamp(75px, 21vw, 90px); }
   .chess-stamp { left: -23px; bottom: max(19%, 78px); width: 52px; }
