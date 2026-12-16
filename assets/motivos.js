@@ -4,26 +4,57 @@
   const album = document.querySelector('.hero-album');
   if (!album) return;
 
-  // Twelve hour marks and sixty minute indices give the small dial a legible scale.
-  const indices = Array.from({length: 60}, (_, index) => {
-    const hour = index % 5 === 0;
-    return '<path d="M50 13v' + (hour ? 5 : 2) + '" stroke-width="' + (hour ? 1.9 : .85) +
-      '" transform="rotate(' + (index * 6) + ' 50 50)"/>';
-  }).join('');
-
   album.insertAdjacentHTML('beforeend', `
     <time class="celaya-clock" role="img" aria-label="Hora local de Celaya">
-      <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-        <circle cx="50" cy="50" r="47" fill="#f7effb" stroke="#7e678e" stroke-width="1.4"/>
-        <circle cx="50" cy="50" r="43" fill="#fffaf1" stroke="#c3acc9"/>
-        <g stroke="#7b6a7e" stroke-linecap="round">${indices}</g>
-        <text x="50" y="73" text-anchor="middle" fill="#70556d" font-family="Georgia, serif" font-size="6.6" letter-spacing="1.15">CELAYA</text>
-        <g stroke="#49355f" stroke-linecap="round">
-          <path data-hand="hour" d="M50 52V31" stroke-width="3.6"/>
-          <path data-hand="minute" d="M50 53V23" stroke-width="2.3"/>
+      <svg viewBox="0 0 144 132" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="visor" x2="1" y2=".35">
+            <stop stop-color="#27edac"/><stop offset=".6" stop-color="#3eff92"/><stop offset="1" stop-color="#65f5df"/>
+          </linearGradient>
+          <linearGradient id="fringe" x2=".28" y2="1">
+            <stop stop-color="#ff659c"/><stop offset=".55" stop-color="#ff2464"/><stop offset="1" stop-color="#da1867"/>
+          </linearGradient>
+          <pattern id="screen-dots" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+            <circle cx="1" cy="1" r=".75" fill="#fff0ef" opacity=".42"/>
+          </pattern>
+          <path id="bangs" d="M9 31 38 8l-5 9L76 5l-8 8 43-5-45 52-2-34-33 18 6-15-16 25Z"/>
+          <g id="lens">
+            <circle r="16.5" fill="#191029"/>
+            <circle r="13.8" fill="#0e1024" stroke="#38ffab" stroke-width="1.65"/>
+            <circle r="8.8" fill="#2253f6"/>
+            <circle r="6.9" fill="#299bff"/>
+            <circle r="4.3" fill="#efffff"/>
+            <circle cx="4.9" cy="-5.6" r="1.5" fill="#fff"/>
+          </g>
+        </defs>
+        <path d="M9 31 38 8l-5 9L76 5l-8 8 43-5-7 9 24-6-8 22 17-8-13 29 10-4-27 36 15 1 9 10-4 19-12 10H25l-12-12 3-21 12-8-14-13 3-13-10-5 9-1Z"
+          fill="#20142f" stroke="#fffcfa" stroke-width="6" stroke-linejoin="round"/>
+        <path fill="#9650bd" d="m107 21 20-10-10 24-10 4zm12 22 18-18-12 26-10 6zM16 62l14 17-15-8Z"/>
+        <path fill="url(#visor)" d="m21 45 41-18 5 11 43-15 9 14-11 29-82 10-5-11Z"/>
+        <path fill="#130f29" d="M26 49 17 34l22 7 14-5-3 9 11 15-2 9-24 2-2 5-1-10Z"/>
+        <g class="optic" transform="translate(44 56) scale(.91)">
+          <use href="#lens"/>
         </g>
-        <path data-hand="second" d="M50 57V21" stroke="#ad6686" stroke-width="1.3" stroke-linecap="round"/>
-        <circle cx="50" cy="50" r="2.6" fill="#6b4b73"/>
+        <g class="optic" transform="translate(94 48)">
+          <g class="winking-lens">
+            <path fill="#130f29" d="M-17 14l1-14 7-8-5-9 11 5 18-9-1 13 1 13 5 6-10-1-8 5Z"/>
+            <use href="#lens"/>
+          </g>
+          <path class="closed-lens" d="M-20 10-4-4-8-14 1-5 19-1 4 1l5 11L-2 2Z" fill="#16102a"/>
+        </g>
+        <use href="#bangs" fill="url(#fringe)"/>
+        <use href="#bangs" fill="url(#screen-dots)"/>
+        <path fill="#ff376e" d="m92 26 33-13-13 10-7 1zm41 25-17 26-14 5 18-22ZM19 61l9 17-7-4z"/>
+        <path fill="#ffafbf" d="m29 24 28-11-10 6zm39-5 29-8-11 5z"/>
+        <path class="mouth-line" d="m52 83 8-6 5 2 7-6 5 3 8-6" fill="none" stroke="#f6ecff" stroke-width="1.8"/>
+        <path class="mouth-grin" d="m51 78 12-1 4 2 5-4 6 1 10-5-14 15-12-1Z" fill="#fff8ff"/>
+        <path fill="#9267c8" d="m16 93 12-7 74-2 21 1 9 11-4 20-12 11H25l-13-12Z"/>
+        <path fill="#1a132e" d="m18 94 11-6 92-1 8 10-4 18-10 9H26l-11-10Z"/>
+        <path fill="#16162c" stroke="#4e4971" d="M28 99l6-7h78l5 5-3 18-5 4H32l-6-6Z"/>
+        <path stroke="#53efc5" stroke-width="2.3" fill="none" d="m31 90 33-1m56 12-2 11m-6 10H99"/>
+        <path fill="#ff4583" d="m20 100 6-5-3 14-5 4zm62 20h6l-2 3h-6zm9 0h6l-2 3h-6z"/>
+        <text x="71.5" y="115" class="clock-readout" text-anchor="middle" fill="#eaffff"
+          font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="27.5" letter-spacing=".3"></text>
       </svg>
     </time>`);
 
@@ -44,12 +75,9 @@
   }
 
   const clock = album.querySelector('.celaya-clock');
-  const hourHand = clock.querySelector('[data-hand="hour"]');
-  const minuteHand = clock.querySelector('[data-hand="minute"]');
-  const secondHand = clock.querySelector('[data-hand="second"]');
-  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const readout = clock.querySelector('.clock-readout');
   const localTime = new Intl.DateTimeFormat('en-GB', {
-    timeZone: 'America/Mexico_City', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+    timeZone: 'America/Mexico_City', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
   });
   let clockVisible = true;
   let timer;
@@ -57,19 +85,14 @@
   function displayTime() {
     window.clearTimeout(timer);
     const now = new Date();
-    const [hour, minute, second] = localTime.format(now).split(':').map(Number);
-    const minuteText = String(hour).padStart(2, '0') + ':' + String(minute).padStart(2, '0');
+    const minuteText = localTime.format(now);
     if (clock.dateTime !== minuteText) {
+      readout.textContent = minuteText;
       clock.dateTime = minuteText;
       clock.setAttribute('aria-label', 'Hora en Celaya, ' + minuteText);
-      clock.title = minuteText + ' en Celaya';
     }
-    hourHand.setAttribute('transform', 'rotate(' + (hour % 12 * 30 + minute / 2) + ' 50 50)');
-    minuteHand.setAttribute('transform', 'rotate(' + (minute * 6) + ' 50 50)');
-    secondHand.setAttribute('transform', 'rotate(' + (second * 6) + ' 50 50)');
     if (clockVisible && !document.hidden) {
-      const period = motionPreference.matches ? 60000 : 1000;
-      timer = window.setTimeout(displayTime, period - now.getTime() % period + 12);
+      timer = window.setTimeout(displayTime, 60000 - now.getTime() % 60000 + 12);
     }
   }
   if ('IntersectionObserver' in window) {
@@ -78,7 +101,6 @@
       displayTime();
     }).observe(clock);
   }
-  motionPreference.addEventListener('change', displayTime);
   document.addEventListener('visibilitychange', displayTime);
   displayTime();
 })();

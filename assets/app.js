@@ -68,7 +68,7 @@
           appear.unobserve(target);
         });
       }, {threshold: 0.08});
-      document.querySelectorAll('.reveal, .record, .flight-ornament').forEach(element => appear.observe(element));
+      document.querySelectorAll('.reveal, .record, .flight-ornament, .city-ornament').forEach(element => appear.observe(element));
     }
     const anchors = [...nav.querySelectorAll('a[href^="#"]')];
     const activeSection = new IntersectionObserver(entries => {
