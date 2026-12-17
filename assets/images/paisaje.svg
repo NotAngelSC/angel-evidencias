@@ -2,25 +2,24 @@
   <defs>
     <style>
       @keyframes wind {
-        to { transform: rotate(180deg); }
+        to { transform: rotate(360deg); }
       }
       @keyframes tumble {
         to { stroke-dashoffset: -96; }
       }
       @keyframes mist {
-        0% { transform: translateX(-18px); opacity: .16; }
-        70% { opacity: .93; }
-        100% { transform: translateX(0); }
+        0%, 100% { opacity: .85; }
+        50% { opacity: .45; }
       }
       @keyframes light {
-        40% { opacity: .38; }
-        70% { opacity: .94; }
+        0%, 100% { opacity: 1; }
+        45% { opacity: .45; }
       }
       @media (prefers-reduced-motion: no-preference) {
-        svg:target .sails { animation: wind 5s ease-in-out; }
-        svg:target .cascade { animation: tumble 2.3s linear 2; }
-        svg:target .mist { animation: mist 4.6s ease-out; }
-        svg:target .lanterns { animation: light 2.2s ease-in-out 2; }
+        svg:target .sails { animation: wind 11s linear infinite; }
+        svg:target .cascade { animation: tumble 2.8s linear infinite; }
+        svg:target .mist { animation: mist 8.6s ease-in-out infinite; }
+        svg:target .lanterns { animation: light 4.3s ease-in-out infinite; }
       }
     </style>
     <radialGradient id="air">

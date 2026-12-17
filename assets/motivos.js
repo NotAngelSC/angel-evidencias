@@ -87,7 +87,7 @@
       <use href="#ice-petal" transform="rotate(300)"/>
       <path d="m0-5 4 3v4L0 5l-4-3v-4Z" fill="#e5f5fe"/>
     </g>
-    <path d="m15 23 2 6 5 2-5 2-2 6-2-6-5-2 5-2Z" fill="#ffd692" stroke="#b17f80" stroke-width="1.3"/>
+    <path class="twinkle" d="m15 23 2 6 5 2-5 2-2 6-2-6-5-2 5-2Z" fill="#ffd692" stroke="#b17f80" stroke-width="1.3"/>
     <circle cx="61" cy="62" r="2" fill="#a78bb8" stroke="none"/>`);
 
   illustrateHeading('#proof-title', 'medal-trace', `
@@ -104,7 +104,7 @@
     <path d="m54 12 5 11 12 1-9 9 2 11-10-6-11 6 3-11-9-9 12-1Z" fill="#ddc5f9"/>
     <path d="m54 14 1 15-14-4 9-1Zm1 15 7 12-8-5-8 5Z" fill="#8870b0" stroke="none"/>
     <path d="m54 14 4 11h10l-13 4Z" fill="#fff" stroke="none"/>
-    <path d="m84 4 2 5 5 2-5 2-2 5-2-5-5-2 5-2Zm-58 6 1 4 4 1-4 1-1 4-1-4-4-1 4-1Z" fill="#ffda96" stroke="#bd8d87" stroke-width="1.2"/>`);
+    <path class="twinkle" d="m84 4 2 5 5 2-5 2-2 5-2-5-5-2 5-2Zm-58 6 1 4 4 1-4 1-1 4-1-4-4-1 4-1Z" fill="#ffda96" stroke="#bd8d87" stroke-width="1.2"/>`);
 
   illustrateHeading('#projects-title', 'code-trace', `
     <path d="M5 37h10l8 8h16M11 28h10l9 9" stroke="#9b81b5"/>
@@ -117,19 +117,51 @@
     <path d="M18 61h79M48 55l3 3h13l3-3" stroke-width="1.6"/>
     <path d="M83 26Q81 13 93 4q3 14-10 22Zm0 0q7-13 22-11-5 11-22 11Z" fill="#a7e3ce"/>
     <path d="m80 30 11-13m-6 8 10-4" stroke-width="1.55"/>
-    <path d="m17 5 2 6 6 2-6 2-2 6-2-6-6-2 6-2Zm81 31 1 4 4 1-4 1-1 4-1-4-4-1 4-1Z" fill="#ffe0a5" stroke="#b88482" stroke-width="1.4"/>`);
+    <path class="twinkle" d="m17 5 2 6 6 2-6 2-2 6-2-6-6-2 6-2Zm81 31 1 4 4 1-4 1-1 4-1-4-4-1 4-1Z" fill="#ffe0a5" stroke="#b88482" stroke-width="1.4"/>`);
 
-  illustrateHeading('#contacto h2', 'plane-trace', `
-    <path d="M3 51q18 16 30 1c10-13-9-19-8-7 1 16 27 17 36-3" stroke="#eccff4" stroke-width="2.2" stroke-dasharray="3 5"/>
-    <path d="M39 30 102 7 83 54 65 42l-8 10-1-16Z" fill="#fbf0ff"/>
-    <path d="M56 36 102 7 65 42l-8 10Z" fill="#a78bc4"/>
-    <path d="M65 42 102 7 83 54Z" fill="#acdeda"/>
-    <path d="M92 25 83 47" stroke="#f6fffe" stroke-width="1.6"/>
-    <path d="M14 18 29 8l18 6M78 63l13-4 12 5" stroke-width="1.2" stroke="#ae95cf"/>
-    <g fill="#ffd89b" stroke="none">
-      <path d="m14 10 2 6 6 2-6 2-2 6-2-6-6-2 6-2Zm77 42 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
-      <circle cx="29" cy="8" r="2.4"/><circle cx="47" cy="14" r="2"/>
-      <circle cx="78" cy="63" r="2"/><circle cx="103" cy="64" r="1.6"/>
+  illustrateHeading('#contacto h2', 'orbit-trace', `
+    <defs>
+      <linearGradient id="moonlight" x2=".6" y2="1">
+        <stop stop-color="#fffbed"/><stop offset="1" stop-color="#ffcf8c"/>
+      </linearGradient>
+      <g id="solar-panel" stroke-width="1.45">
+        <rect x="11" y="-7.5" width="18" height="15" rx="1.4" fill="#6262a9" stroke="#c3f7ff"/>
+        <path d="M17-7v14m6-14V7M11 0h18" stroke="#a9e8f5" stroke-width="1.2"/>
+      </g>
+    </defs>
+    <path d="M6 32C15 2 75-3 88 29S55 72 33 62" stroke="#ceb6e7" stroke-width="1.3" stroke-dasharray="1.5 4"/>
+    <g class="moon" stroke="none">
+      <circle cx="82" cy="26" r="20" fill="#796499"/>
+      <path d="M82 6A20 20 0 1 0 101 32Q87 35 81 24Q76 14 82 6Z" fill="url(#moonlight)"/>
+      <path d="M69 16Q62 25 69 35" stroke="#fffeeb" stroke-width="1.5"/>
+      <g fill="#cf906a" opacity=".55">
+        <circle cx="74.5" cy="33.5" r="3.1"/><circle cx="70" cy="25" r="1.7"/>
+        <circle cx="83" cy="40" r="1.7"/><circle cx="88.5" cy="37" r="1"/>
+      </g>
+      <path d="m92 12 1.3 4.6L98 18l-4.7 1.4L92 24l-1.3-4.6L86 18l4.7-1.4Z" fill="#fff6d9"/>
+    </g>
+    <g class="satellite">
+      <g transform="translate(35 43) rotate(28) scale(.93)">
+        <path d="M-13 0h26" stroke="#ffdc98" stroke-width="3.5"/>
+        <use href="#solar-panel"/><use href="#solar-panel" transform="scale(-1 1)"/>
+        <g stroke="#372956" stroke-width="1.4">
+          <path d="M-5 8h10l2 6H-7Z" fill="#dac0f8"/>
+          <rect x="-8" y="-9" width="16" height="19" rx="3" fill="#fff3df"/>
+          <path d="M-7 3H7v5H-7Z" fill="#ffbb70" stroke="none"/>
+          <circle cy="-3" r="3.2" fill="#8fdbd7"/>
+          <path d="M-10-16Q0 0 10-16Z" fill="#e8dbff" stroke="#fff7fa"/>
+          <path d="M0-15v-6" stroke="#fff9e4"/>
+          <circle cy="-21" r="2" fill="#ffd47e" stroke="none"/>
+        </g>
+        <g stroke="#a0f4dc" stroke-width="1.9">
+          <path class="signal" d="M-5-25q5-4 10 0"/>
+          <path class="signal" d="M-9-29q9-7 18 0"/>
+        </g>
+      </g>
+    </g>
+    <g class="twinkle" stroke="none" fill="#ffdf9d">
+      <path d="m13 5 1.8 6.2L21 13l-6.2 1.8L13 21l-1.8-6.2L5 13l6.2-1.8Zm78 37 1.6 5.4L98 55l-5.4 1.6L91 62l-1.6-5.4L84 55l5.4-1.6Z"/>
+      <circle cx="62" cy="53" r="1.65"/><circle cx="102" cy="43" r="1.45"/>
     </g>`);
 
   const clock = album.querySelector('.celaya-clock');
@@ -156,6 +188,7 @@
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(([entry]) => {
       clockVisible = entry.isIntersecting;
+      clock.classList.toggle('resting', !clockVisible);
       displayTime();
     }).observe(clock);
   }

@@ -60,20 +60,38 @@
   setFilter('todos');
 
   if ('IntersectionObserver' in window) {
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      const appear = new IntersectionObserver(entries => {
-        entries.forEach(({target, isIntersecting}) => {
-          if (!isIntersecting) return;
-          target.classList.add('is-visible');
-          // The SVGs have a static first frame. Start their short animation on entry.
-          const illustration = target.querySelector('img[data-animate]');
-          if (illustration) illustration.src += '#play';
-          appear.unobserve(target);
-        });
-      }, {threshold: 0.08});
-      document.querySelectorAll('.reveal, .record, .chapter-ornament, .flight-ornament, .city-ornament, .closing-landscape')
-        .forEach(element => appear.observe(element));
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const appear = new IntersectionObserver(entries => {
+      entries.forEach(({target, isIntersecting}) => {
+        if (!isIntersecting) return;
+        target.classList.add('is-visible');
+        if (!reduced.matches && target.matches('.flight-ornament')) {
+          target.querySelector('img[data-animate]').src += '#play';
+        }
+        appear.unobserve(target);
+      });
+    }, {threshold: 0.08});
+    document.querySelectorAll('.reveal, .record, .flight-ornament, .city-ornament')
+      .forEach(element => appear.observe(element));
+
+    // Only loop the ambient details in view. The flight and train run once.
+    const scenes = document.querySelectorAll('.chapter-ornament, .closing-landscape, .city-ornament, .section-heading, #contacto h2');
+    const ambient = new IntersectionObserver(entries => {
+      entries.forEach(({target, isIntersecting}) => {
+        target.classList.toggle('resting', !isIntersecting);
+        const art = target.querySelector('img[data-animate]');
+        if (!art) return;
+        const source = art.src.split('#')[0];
+        const next = isIntersecting && !reduced.matches ? source + '#play' : source;
+        if (art.src !== next) art.src = next;
+      });
+    });
+    function observeScenes() {
+      ambient.disconnect();
+      scenes.forEach(scene => ambient.observe(scene));
     }
+    reduced.addEventListener('change', observeScenes);
+    observeScenes();
     const anchors = [...nav.querySelectorAll('a[href^="#"]')];
     const activeSection = new IntersectionObserver(entries => {
       for (const {target, isIntersecting} of entries) {

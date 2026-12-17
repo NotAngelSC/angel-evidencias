@@ -49,7 +49,8 @@
   pointer-events: none;
   user-select: none;
 }
-.plane-trace { width: 1.75em; color: #f6e8ff; }
+.orbit-trace { width: 2.14em; color: #f6e8ff; }
+.satellite { transform-origin: 35px 43px; }
 .medal-trace { width: 1.35em; }
 
 .stories { padding-top: clamp(20px, 2vw, 32px); }
@@ -143,25 +144,37 @@
   to { clip-path: inset(-10% 0 -10% 0); opacity: 1; }
 }
 @keyframes optic-wink {
-  0%, 100% { transform: scaleY(1); }
-  18%, 78% { transform: scaleY(0); }
+  0%, 10%, 100% { transform: scaleY(1); }
+  2%, 8% { transform: scaleY(0); }
 }
 @keyframes sync-display {
-  0%, 100% { text-shadow: none; }
-  30% { text-shadow: -2px 0 #ff286d, 2px 0 #20edc3; }
-  70% { text-shadow: 1px 0 #ff286d, -1px 0 #20edc3; }
+  0%, 6%, 100% { text-shadow: none; }
+  2% { text-shadow: -1.5px 0 #ff286d, 1.5px 0 #20edc3; }
+  4% { text-shadow: 1px 0 #ff286d, -1px 0 #20edc3; }
 }
 @keyframes transit {
   from { stroke-dashoffset: 10; }
   to { stroke-dashoffset: -101; }
 }
 @keyframes show-smile {
-  0%, 100% { opacity: 0; }
-  16%, 80% { opacity: 1; }
+  0%, 10%, 100% { opacity: 0; }
+  2%, 8% { opacity: 1; }
 }
 @keyframes hide-line {
+  0%, 10%, 100% { opacity: 1; }
+  2%, 8% { opacity: 0; }
+}
+@keyframes starlight {
   0%, 100% { opacity: 1; }
-  16%, 80% { opacity: 0; }
+  52% { opacity: .38; }
+}
+@keyframes satellite-tilt {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(4deg); }
+}
+@keyframes radio-signal {
+  0%, 15%, 62%, 100% { opacity: .22; }
+  27%, 42% { opacity: 1; }
 }
 
 @keyframes album-settle {
@@ -183,10 +196,15 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   .city-ornament.is-visible .city-transit { animation: transit 2.1s .3s ease-in-out both; }
-  .clock-readout { animation: sync-display .4s .52s ease-out; }
-  .winking-lens { animation: optic-wink .64s 1.12s ease-in-out; }
-  .closed-lens, .mouth-grin { animation: show-smile .64s 1.12s ease-in-out; }
-  .mouth-line { animation: hide-line .64s 1.12s ease-in-out; }
+  .clock-readout { animation: sync-display 6.4s .52s ease-out infinite; }
+  .winking-lens { animation: optic-wink 6.4s 1.12s ease-in-out infinite; }
+  .closed-lens, .mouth-grin { animation: show-smile 6.4s 1.12s ease-in-out infinite; }
+  .mouth-line { animation: hide-line 6.4s 1.12s ease-in-out infinite; }
+  .is-visible .twinkle { animation: starlight 3.8s ease-in-out infinite; }
+  .is-visible .satellite { animation: satellite-tilt 6.8s ease-in-out infinite; }
+  .is-visible .signal { animation: radio-signal 3.4s ease-in-out infinite; }
+  .is-visible .signal + .signal { animation-delay: .32s; }
+  .celaya-clock.resting *, .resting .heading-art * { animation-play-state: paused; }
   .flight-ornament.is-visible img {
     animation: rayquaza-glide 3.3s linear both;
   }
@@ -204,6 +222,8 @@
 @media (min-width: 681px) and (max-width: 821px) {
   .shelf .section-heading { flex-wrap: wrap; gap: 12px; }
   .shelf .section-aside { max-width: 100%; }
+  footer h2.illustrated-heading { font-size: 4.85vw; }
+  footer .footer-links { flex: none; gap: 8px 16px; }
 }
 @media (min-width: 681px) and (max-width: 1024px) {
   .celaya-clock { top: -23px; right: -22px; }
@@ -220,6 +240,7 @@
   #projects-title.illustrated-heading,
   footer h2.illustrated-heading { font-size: clamp(1.65rem, 8.35vw, 3.15rem); }
   .heading-art { width: 1.4em; }
+  .orbit-trace { width: 1.83em; }
   .medal-trace { width: 1.24em; }
 }
 @media print {
